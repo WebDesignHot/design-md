@@ -3,7 +3,7 @@ name: Captions
 tagline: 'Near-white studio canvas, an Exposure display, and a violet brand keyed off a full crayon-box of CSS color vars.'
 updated_at: 2026-05-29T21:43:24.653Z
 published_at: 2026-05-29T21:43:24.653Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.captions.ai
 spec: webdesignhot/0.2
 profile: catalog

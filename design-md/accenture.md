@@ -3,7 +3,7 @@ name: Accenture
 tagline: Dark hero, white Graphik, and one electric purple — the `>` greater-than mark made into a whole consulting brand. '#a600ff' is always moving forward.
 updated_at: 2026-05-28T22:15:39.999Z
 published_at: 2026-05-28T22:15:39.999Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.accenture.com
 spec: webdesignhot/0.2
 profile: catalog

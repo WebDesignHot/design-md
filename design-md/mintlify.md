@@ -3,7 +3,7 @@ name: Mintlify
 tagline: Documentation-platform marketing — pure white canvas, mint-green accent, Inter at tight tracking, near-black pill CTAs.
 updated_at: 2026-05-05T10:17:17+12:00
 published_at: 2026-05-03T10:27:49+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://mintlify.com
 spec: webdesignhot/0.2
 profile: catalog

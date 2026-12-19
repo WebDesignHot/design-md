@@ -3,7 +3,7 @@ name: One Medical
 tagline: "Warm, human primary care presented with clinical clarity."
 updated_at: 2026-08-05T01:25:47.285Z
 published_at: 2026-08-05T01:25:47.285Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.onemedical.com/
 spec: webdesignhot/0.2
 profile: catalog

@@ -3,7 +3,7 @@ name: Capital One
 tagline: Confident-accessible banking — navy authority, one red swoosh, 2px-sharp blue.
 updated_at: 2026-05-28T22:15:11.824Z
 published_at: 2026-05-28T22:15:11.824Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.capitalone.com
 spec: webdesignhot/0.2
 profile: catalog

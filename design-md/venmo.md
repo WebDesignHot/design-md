@@ -3,7 +3,7 @@ name: Venmo
 tagline: A single confident `#3d95ce` blue, Aktiv Grotesk geometry, and a social-feed informality — payments dressed as group chat.
 updated_at: 2026-05-04T14:57:35+12:00
 published_at: 2026-05-04T14:57:35+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://venmo.com
 spec: webdesignhot/0.2
 profile: catalog

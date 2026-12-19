@@ -3,7 +3,7 @@ name: "WireGuard"
 tagline: "Cryptographic confidence through compact panels and restrained identity."
 updated_at: 2026-08-23T11:57:31.087Z
 published_at: 2026-08-23T11:57:31.087Z
-author: webdesignhot
+author: WebDesignHot
 source_url: "https://www.wireguard.com/"
 spec: webdesignhot/0.2
 profile: catalog

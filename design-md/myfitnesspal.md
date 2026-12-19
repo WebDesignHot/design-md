@@ -3,7 +3,7 @@ name: MyFitnessPal
 tagline: Fitness-tracking utility — MFP Blue on white, Inter sans, dense calorie-and-macro grids, conversion-first navigation.
 updated_at: 2026-05-08T00:00:00.000Z
 published_at: 2026-05-07T20:02:28.993Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.myfitnesspal.com
 spec: webdesignhot/0.2
 profile: catalog

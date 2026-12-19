@@ -3,7 +3,7 @@ name: Everlane
 tagline: Pure white canvas, Maison Neue Book, near-black ink — radical-transparency DTC minimalism.
 updated_at: 2026-05-28T23:13:19.327Z
 published_at: 2026-05-28T23:13:19.327Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.everlane.com
 spec: webdesignhot/0.2
 profile: catalog

@@ -1,9 +1,9 @@
 ---
 name: Pitch
-tagline: Enormous Mark Pro headlines on a black hero, then a clean white workspace — violet #5318eb is the one loud move.
+tagline: 'Enormous Mark Pro headlines on a black hero, then a clean white workspace — violet #5318eb is the one loud move.'
 updated_at: 2026-05-29T00:00:00.000Z
 published_at: 2026-05-28T23:12:55.645Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://pitch.com
 spec: webdesignhot/0.2
 profile: catalog

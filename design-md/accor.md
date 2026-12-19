@@ -3,7 +3,7 @@ name: Accor
 tagline: "A multi-brand hospitality booking system with a calm navy anchor."
 updated_at: 2026-08-05T01:54:35.032Z
 published_at: 2026-08-05T01:54:35.032Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://all.accor.com/
 spec: webdesignhot/0.2
 profile: catalog

@@ -3,7 +3,7 @@ name: Udio
 tagline: A pitch-black stage with near-white Innovator display type and a single magenta-pink spotlight — a recording console reimagined as a creative canvas.
 updated_at: 2026-05-29T10:00:00.000Z
 published_at: 2026-05-28T23:11:09.374Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.udio.com
 spec: webdesignhot/0.2
 profile: catalog

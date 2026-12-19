@@ -3,7 +3,7 @@ name: Rare Beauty
 tagline: Soft lavender on cream — Selena Gomez's beauty brand with mental-health-aware editorial restraint and serif-led product cards.
 updated_at: 2026-05-08T00:00:00.000Z
 published_at: 2026-05-08T00:00:00.000Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.rarebeauty.com
 spec: webdesignhot/0.2
 profile: catalog

@@ -3,7 +3,7 @@ name: Monzo
 tagline: Hot Coral `#ff4f40` on bright white, MonzoSans humanist geometry, and a transparent challenger-bank warmth.
 updated_at: 2026-05-28T22:15:26.033Z
 published_at: 2026-05-28T22:15:26.033Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://monzo.com
 spec: webdesignhot/0.2
 profile: catalog

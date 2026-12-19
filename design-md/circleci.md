@@ -3,7 +3,7 @@ name: CircleCI
 tagline: Light-content CI/CD platform — near-black hero, Inter sans, navy chrome with a restrained CircleCI-green accent.
 updated_at: 2026-05-28T23:12:04.434Z
 published_at: 2026-05-28T23:12:04.434Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://circleci.com
 spec: webdesignhot/0.2
 profile: catalog

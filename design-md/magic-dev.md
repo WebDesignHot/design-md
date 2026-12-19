@@ -3,7 +3,7 @@ name: Magic
 tagline: 'Frontier-research minimalism — white canvas, Aeonik display, Suisse Intl body, near-black ink, one radix-blue accent.'
 updated_at: 2026-05-29T21:43:38.103Z
 published_at: 2026-05-29T21:43:38.103Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://magic.dev
 spec: webdesignhot/0.2
 profile: catalog

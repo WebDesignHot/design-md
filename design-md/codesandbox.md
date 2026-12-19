@@ -1,9 +1,9 @@
 ---
 name: CodeSandbox
-tagline: Pale-lime electricity on a #0e0e0e void — TWK Everett at 120px, Inter underneath, one lime CTA doing all the work.
+tagline: 'Pale-lime electricity on a #0e0e0e void — TWK Everett at 120px, Inter underneath, one lime CTA doing all the work.'
 updated_at: 2026-05-28T23:12:15.515Z
 published_at: 2026-05-28T23:12:15.515Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://codesandbox.io
 spec: webdesignhot/0.2
 profile: catalog

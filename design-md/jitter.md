@@ -3,7 +3,7 @@ name: Jitter
 tagline: 'Minimal white motion-tool page with heavyweight black type and soft violet CTAs.'
 updated_at: 2026-07-08T21:19:00+12:00
 published_at: 2026-07-08T21:19:00+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://jitter.video
 spec: webdesignhot/0.2
 profile: catalog

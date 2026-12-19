@@ -3,7 +3,7 @@ name: Tailscale
 tagline: Warm-light approachable-technical — off-white canvas, near-black Inter, brick-red accent.
 updated_at: 2026-05-29T00:00:00.000Z
 published_at: 2026-05-28T22:16:01.704Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://tailscale.com
 spec: webdesignhot/0.2
 profile: catalog

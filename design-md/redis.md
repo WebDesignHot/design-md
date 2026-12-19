@@ -3,7 +3,7 @@ name: "Redis"
 tagline: "Real-time data infrastructure with editorial scale and electric contrast."
 updated_at: 2026-08-23T11:57:28.156Z
 published_at: 2026-08-23T11:57:28.156Z
-author: webdesignhot
+author: WebDesignHot
 source_url: "https://redis.io/"
 spec: webdesignhot/0.2
 profile: catalog

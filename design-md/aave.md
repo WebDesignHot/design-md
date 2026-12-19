@@ -3,7 +3,7 @@ name: Aave
 tagline: 'Ghost-soft DeFi — lavender #978fff on white, custom Aave Repro sans, pastel gradients in a usually-brutalist lending space.'
 updated_at: 2026-05-28T23:13:45.033Z
 published_at: 2026-05-28T23:13:45.033Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://aave.com
 spec: webdesignhot/0.2
 profile: catalog

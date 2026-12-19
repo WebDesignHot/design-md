@@ -3,7 +3,7 @@ name: Inngest
 tagline: 'Durable workflows on a near-black canvas — Whyte display, muted gold CTAs, sharp 0px edges.'
 updated_at: 2026-05-29T21:44:22.007Z
 published_at: 2026-05-29T21:44:22.007Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.inngest.com
 spec: webdesignhot/0.2
 profile: catalog

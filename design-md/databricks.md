@@ -1,9 +1,9 @@
 ---
 name: Databricks
-tagline: Signature Databricks Red #EB1600 over stark white canvas — the lakehouse brand that picked red while every other data tool picked blue.
+tagline: 'Signature Databricks Red #EB1600 over stark white canvas — the lakehouse brand that picked red while every other data tool picked blue.'
 updated_at: 2026-05-28T00:00:00.000Z
 published_at: 2026-05-27T23:16:57.179Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.databricks.com
 spec: webdesignhot/0.2
 profile: catalog

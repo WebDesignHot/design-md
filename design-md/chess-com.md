@@ -3,7 +3,7 @@ name: Chess.com
 tagline: Focused online chess in warm dark surfaces, dimensional green actions, and a stable tournament-ready board.
 updated_at: 2026-08-03T06:39:00.000Z
 published_at: 2026-08-03T06:39:00.000Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.chess.com/
 spec: webdesignhot/0.2
 profile: catalog

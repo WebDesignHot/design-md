@@ -3,7 +3,7 @@ name: Lufthansa
 tagline: 'Navy airline service shell with yellow identity accents, light booking surfaces, and precise travel modules.'
 updated_at: 2026-07-26T12:00:00+12:00
 published_at: 2026-07-26T12:00:00+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.lufthansa.com
 spec: webdesignhot/0.2
 profile: catalog

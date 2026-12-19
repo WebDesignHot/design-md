@@ -3,7 +3,7 @@ name: Harvey
 tagline: Counsel-grade dark — warm near-black canvas, custom serif display, ivory CTA, sharp 4px monochrome.
 updated_at: 2026-05-29T21:43:33.521Z
 published_at: 2026-05-29T21:43:33.521Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.harvey.ai
 spec: webdesignhot/0.2
 profile: catalog

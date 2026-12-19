@@ -3,7 +3,7 @@ name: Nuxt
 tagline: Forest-green `#00dc82` glow on a near-black canvas — Vue-flavored warmth dressed for the cosmos.
 updated_at: 2026-05-06T15:27:43+12:00
 published_at: 2026-05-03T16:32:19+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://nuxt.com
 spec: webdesignhot/0.2
 profile: catalog

@@ -3,7 +3,7 @@ name: T-Mobile
 tagline: T-Mobile magenta (#E20074) dominates a near-white canvas — Un-carrier loudness in TeleNeo display weight.
 updated_at: 2026-05-27T23:16:28.670Z
 published_at: 2026-05-27T23:16:28.670Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.t-mobile.com
 spec: webdesignhot/0.2
 profile: catalog

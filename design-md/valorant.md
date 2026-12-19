@@ -3,7 +3,7 @@ name: Valorant
 tagline: Tactical-shooter design language — Tungsten condensed all-caps, signal-red CTAs, and an off-white text the brand calls "ECE8E1".
 updated_at: 2026-05-08T00:00:00.000Z
 published_at: 2026-05-07T20:01:46.885Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://playvalorant.com
 spec: webdesignhot/0.2
 profile: catalog

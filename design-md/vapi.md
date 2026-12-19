@@ -3,7 +3,7 @@ name: Vapi
 tagline: Near-black developer canvas lit by a signature lime and a playful multi-color set — Avantt display at 80px over Season Sans body, cream text, r12 CTAs.
 updated_at: 2026-05-29T21:43:56.803Z
 published_at: 2026-05-29T21:43:56.803Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://vapi.ai
 spec: webdesignhot/0.2
 profile: catalog

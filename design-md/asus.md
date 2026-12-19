@@ -3,7 +3,7 @@ name: ASUS
 tagline: Republic of Gamers red `#cd0000` on black with bold sans — Taiwan engineering meets esports brutalism.
 updated_at: 2026-05-05T14:31:15+12:00
 published_at: 2026-05-05T10:17:17+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.asus.com
 spec: webdesignhot/0.2
 profile: catalog

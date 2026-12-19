@@ -3,7 +3,7 @@ name: Axios
 tagline: Smart-brevity in chromatic form — blocky white canvas, Tiempos-flavored Atiza serif, signature `Why it matters:` time-bars and bullet-first prose.
 updated_at: 2026-05-05T10:17:17+12:00
 published_at: 2026-05-05T10:17:17+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.axios.com
 spec: webdesignhot/0.2
 profile: catalog

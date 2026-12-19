@@ -3,7 +3,7 @@ name: Synthesia
 tagline: A white enterprise canvas where Basier Square headlines run near-black navy and a single indigo-blue pill carries every action.
 updated_at: 2026-05-29T21:43:20.397Z
 published_at: 2026-05-29T21:43:20.397Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.synthesia.io
 spec: webdesignhot/0.2
 profile: catalog

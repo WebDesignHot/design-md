@@ -1,9 +1,9 @@
 ---
 name: Hyperliquid
-tagline: Near-black #04060c canvas, mint-teal #97FCE4 voltage, Inter throughout — a fast, minimal on-chain perps terminal.
+tagline: 'Near-black #04060c canvas, mint-teal #97FCE4 voltage, Inter throughout — a fast, minimal on-chain perps terminal.'
 updated_at: 2026-05-28T23:13:52.119Z
 published_at: 2026-05-28T23:13:52.119Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://hyperliquid.xyz
 spec: webdesignhot/0.2
 profile: catalog

@@ -3,7 +3,7 @@ name: Tripadvisor
 tagline: "Travel discovery organized around trusted reviews and decisions."
 updated_at: 2026-08-05T01:26:05.140Z
 published_at: 2026-08-05T01:26:05.140Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.tripadvisor.com/
 spec: webdesignhot/0.2
 profile: catalog

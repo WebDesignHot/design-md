@@ -3,7 +3,7 @@ name: Glif
 tagline: Near-black Manrope on near-white, anchored by one confident green CTA — a playful creative-agent canvas.
 updated_at: 2026-05-28T23:11:41.344Z
 published_at: 2026-05-28T23:11:41.344Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://glif.app
 spec: webdesignhot/0.2
 profile: catalog

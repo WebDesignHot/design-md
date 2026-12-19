@@ -3,7 +3,7 @@ name: Gitpod
 tagline: Editorial dev-tool calm — light canvas, near-black navy text, ABC Diatype sans + Martina Plantijn serif, 8px radius.
 updated_at: 2026-05-28T23:12:29.333Z
 published_at: 2026-05-28T23:12:29.333Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.gitpod.io
 spec: webdesignhot/0.2
 profile: catalog

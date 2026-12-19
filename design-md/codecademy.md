@@ -3,7 +3,7 @@ name: Codecademy
 tagline: Hands-on technical learning in midnight workspaces, crisp white type, and high-signal yellow actions.
 updated_at: 2026-08-03T06:31:00.000Z
 published_at: 2026-08-03T06:31:00.000Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.codecademy.com/
 spec: webdesignhot/0.2
 profile: catalog

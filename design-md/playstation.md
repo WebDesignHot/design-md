@@ -3,7 +3,7 @@ name: PlayStation
 tagline: Sony's Cinema-Black canvas with PS Blue and a custom SST sans — gaming-as-cinema, premium hardware in editorial restraint.
 updated_at: 2026-05-08T00:00:00.000Z
 published_at: 2026-05-07T20:01:38.781Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.playstation.com
 spec: webdesignhot/0.2
 profile: catalog

@@ -3,7 +3,7 @@ name: LlamaIndex
 tagline: White canvas with Inter and a signature `#1b9aff` blue — RAG infrastructure dressed as a clean technical reference card.
 updated_at: 2026-05-04T20:53:02+12:00
 published_at: 2026-05-04T20:53:02+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.llamaindex.ai
 spec: webdesignhot/0.2
 profile: catalog

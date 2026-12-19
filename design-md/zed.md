@@ -3,7 +3,7 @@ name: Zed
 tagline: 'Warm paper-light canvas, IBM Plex Serif headlines at light weight, one electric-blue download button — a code editor''s site that reads like a typesetter''s page.'
 updated_at: 2026-05-28T23:11:46.847Z
 published_at: 2026-05-28T23:11:46.847Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://zed.dev
 spec: webdesignhot/0.2
 profile: catalog

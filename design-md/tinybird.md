@@ -3,7 +3,7 @@ name: Tinybird
 tagline: Near-black developer canvas lit by one bright mint-green — managed ClickHouse with sharp, zero-radius CTAs.
 updated_at: 2026-05-29T21:44:26.874Z
 published_at: 2026-05-29T21:44:26.874Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.tinybird.co
 spec: webdesignhot/0.2
 profile: catalog

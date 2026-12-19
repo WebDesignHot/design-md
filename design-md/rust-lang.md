@@ -3,7 +3,7 @@ name: Rust
 tagline: "A systems language community framed by orange, documentation, and care."
 updated_at: 2026-08-05T01:54:47.440Z
 published_at: 2026-08-05T01:54:47.440Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.rust-lang.org/
 spec: webdesignhot/0.2
 profile: catalog

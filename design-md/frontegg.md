@@ -3,7 +3,7 @@ name: Frontegg
 tagline: PP Neue Machina display + Neue Montreal body — plug-and-play user-management with deep-blue gravitas.
 updated_at: 2026-05-04T21:19:12+12:00
 published_at: 2026-05-04T21:19:12+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://frontegg.com
 spec: webdesignhot/0.2
 profile: catalog

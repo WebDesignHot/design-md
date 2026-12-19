@@ -3,7 +3,7 @@ name: Meta
 tagline: Optimistic blue (#0467df) on a white corporate canvas — Optimistic Display headlines, generous space, social-platform conglomerate at rest.
 updated_at: 2026-05-03T20:43:35+12:00
 published_at: 2026-05-03T20:43:35+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://about.meta.com
 spec: webdesignhot/0.2
 profile: catalog

@@ -3,7 +3,7 @@ name: Udacity
 tagline: 'Dark AI-skills marketplace with electric blue actions, Plus Jakarta Sans display type, and project-led proof.'
 updated_at: 2026-07-26T12:00:00+12:00
 published_at: 2026-07-26T12:00:00+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.udacity.com
 spec: webdesignhot/0.2
 profile: catalog

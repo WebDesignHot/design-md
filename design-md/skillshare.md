@@ -3,7 +3,7 @@ name: Skillshare
 tagline: Creative learning discovery in crisp black and white, mint actions, and image-led class shelves.
 updated_at: 2026-08-03T06:30:00.000Z
 published_at: 2026-08-03T06:30:00.000Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.skillshare.com/en/
 spec: webdesignhot/0.2
 profile: catalog

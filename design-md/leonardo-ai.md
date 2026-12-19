@@ -3,7 +3,7 @@ name: Leonardo.Ai
 tagline: A pure-black cinematic canvas where ufficioDisplay headlines and white full-pill CTAs frame generative imagery — a film studio's title card, Canva-owned.
 updated_at: 2026-05-29T00:00:00.000Z
 published_at: 2026-05-28T23:11:29.264Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://leonardo.ai
 spec: webdesignhot/0.2
 profile: catalog

@@ -3,7 +3,7 @@ name: "PyPI"
 tagline: "Python package discovery with a clear blue index and release trail."
 updated_at: 2026-08-05T04:56:08.562Z
 published_at: 2026-08-05T04:56:08.562Z
-author: webdesignhot
+author: WebDesignHot
 source_url: "https://pypi.org/"
 spec: webdesignhot/0.2
 profile: catalog

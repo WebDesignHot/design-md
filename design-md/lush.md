@@ -3,7 +3,7 @@ name: LUSH
 tagline: "Colorful handmade beauty retail with product detail and ethical storytelling."
 updated_at: 2026-08-05T01:55:54.299Z
 published_at: 2026-08-05T01:55:54.299Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.lush.com/us/en_us
 spec: webdesignhot/0.2
 profile: catalog

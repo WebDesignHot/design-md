@@ -3,7 +3,7 @@ name: Vuori
 tagline: Coastal-California performance calm — Aktiv Grotesk on pure white, warm near-black `#333333` ink, restrained small type (28px h1), photography-led, sharp 0px corners. Premium-athletic that never raises its voice.
 updated_at: 2026-05-29T21:45:22.003Z
 published_at: 2026-05-29T21:45:22.003Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://vuori.com
 spec: webdesignhot/0.2
 profile: catalog

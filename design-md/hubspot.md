@@ -3,7 +3,7 @@ name: HubSpot
 tagline: Warm coral-orange (#FF7A59) on a near-white canvas, a humanist sans set generous and round, and a brand voice that turned inbound marketing into a methodology.
 updated_at: 2026-05-27T23:16:48.365Z
 published_at: 2026-05-27T23:16:48.365Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.hubspot.com
 spec: webdesignhot/0.2
 profile: catalog

@@ -3,7 +3,7 @@ name: Loom
 tagline: White canvas, Charlie Display sans, and a confident Atlassian blue pill — async video that feels like a calm, friendly workspace.
 updated_at: 2026-05-29T21:44:31.560Z
 published_at: 2026-05-29T21:44:31.560Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.loom.com
 spec: webdesignhot/0.2
 profile: catalog

@@ -1,9 +1,9 @@
 ---
 name: MongoDB
-tagline: Signature MongoDB green #00ed64 pill CTAs over deep-teal hero bands and stark white documentation surfaces — database brand made playful-credible.
+tagline: 'Signature MongoDB green #00ed64 pill CTAs over deep-teal hero bands and stark white documentation surfaces — database brand made playful-credible.'
 updated_at: 2026-05-04T14:57:35+12:00
 published_at: 2026-05-04T14:57:35+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://mongodb.com
 spec: webdesignhot/0.2
 profile: catalog

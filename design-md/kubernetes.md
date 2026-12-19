@@ -3,7 +3,7 @@ name: "Kubernetes"
 tagline: "Cloud-native orchestration with confident blue and practical depth."
 updated_at: 2026-08-23T11:57:20.811Z
 published_at: 2026-08-23T11:57:20.811Z
-author: webdesignhot
+author: WebDesignHot
 source_url: "https://kubernetes.io/"
 spec: webdesignhot/0.2
 profile: catalog

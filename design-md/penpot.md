@@ -3,7 +3,7 @@ name: Penpot
 tagline: Open-source design-and-code platform — dark hero, Work Sans display, mint-green action surface on a white canvas.
 updated_at: 2026-05-29T21:44:49.221Z
 published_at: 2026-05-29T21:44:49.221Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://penpot.app
 spec: webdesignhot/0.2
 profile: catalog

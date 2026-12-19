@@ -3,7 +3,7 @@ name: Base44
 tagline: 'Warm dotted builder canvas with orange actions, blue emphasis, and chunky Dazzed type.'
 updated_at: 2026-07-08T21:18:00+12:00
 published_at: 2026-07-08T21:18:00+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://base44.com
 spec: webdesignhot/0.2
 profile: catalog

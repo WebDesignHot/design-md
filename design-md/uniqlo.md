@@ -3,7 +3,7 @@ name: Uniqlo
 tagline: Signature red `#ff0000`, Helvetica Neue system stack, japanese-utility-functional grid — the LifeWear engine.
 updated_at: 2026-05-04T19:57:58+12:00
 published_at: 2026-05-04T19:57:58+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.uniqlo.com
 spec: webdesignhot/0.2
 profile: catalog

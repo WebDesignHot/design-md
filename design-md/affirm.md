@@ -3,7 +3,7 @@ name: Affirm
 tagline: 'Honest-money fintech in the dark — indigo #4a4af4 CTAs at near-pill 96px radius, light-weight white headlines, no fine print.'
 updated_at: 2026-05-28T22:15:35.438Z
 published_at: 2026-05-28T22:15:35.438Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.affirm.com
 spec: webdesignhot/0.2
 profile: catalog

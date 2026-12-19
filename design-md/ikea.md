@@ -3,7 +3,7 @@ name: IKEA
 tagline: Yellow `#ffdb00` on blue `#0058a3`, Noto IKEA sans, Swedish-democratic-design retail at planetary scale.
 updated_at: 2026-05-28T00:00:00.000Z
 published_at: 2026-05-27T23:16:08.047Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.ikea.com
 spec: webdesignhot/0.2
 profile: catalog

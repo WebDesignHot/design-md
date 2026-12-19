@@ -3,7 +3,7 @@ name: Aesop
 tagline: Monochrome-warm apothecary — ivory canvas, charcoal type, Suisse Int'l set small, 0px corners.
 updated_at: 2026-05-29T21:45:15.132Z
 published_at: 2026-05-29T21:45:15.132Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.aesop.com
 spec: webdesignhot/0.2
 profile: catalog

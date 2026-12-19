@@ -3,7 +3,7 @@ name: Zeplin
 tagline: "Design handoff made visible through blue structure and shared detail."
 updated_at: 2026-08-05T01:54:51.958Z
 published_at: 2026-08-05T01:54:51.958Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://zeplin.io/
 spec: webdesignhot/0.2
 profile: catalog

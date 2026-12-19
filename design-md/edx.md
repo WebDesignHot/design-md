@@ -3,7 +3,7 @@ name: edX
 tagline: 'Online-learning marketplace with dark teal navigation, warm editorial hero, orange CTAs, and university course cards.'
 updated_at: 2026-07-09T13:20:00+12:00
 published_at: 2026-07-09T13:20:00+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.edx.org
 spec: webdesignhot/0.2
 profile: catalog

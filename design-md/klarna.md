@@ -3,7 +3,7 @@ name: Klarna
 tagline: 'Klarna PINK `#ffa8cd` on white, near-black navy `#0b051d` ink, Klarna Title at billboard scale.'
 updated_at: 2026-05-28T22:15:33.398Z
 published_at: 2026-05-28T22:15:33.398Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.klarna.com
 spec: webdesignhot/0.2
 profile: catalog

@@ -3,7 +3,7 @@ name: Paddle
 tagline: 'Merchant-of-record calm — condensed serif headlines on a near-black canvas with warm cream and sand CTAs.'
 updated_at: 2026-05-28T23:12:37.718Z
 published_at: 2026-05-28T23:12:37.718Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.paddle.com
 spec: webdesignhot/0.2
 profile: catalog

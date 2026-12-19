@@ -3,7 +3,7 @@ name: Patagonia
 tagline: Outdoor-cooperative editorial — Futura sans on cream, ranger-station palette, photography-led story-first marketing.
 updated_at: 2026-05-08T00:00:00.000Z
 published_at: 2026-05-08T00:00:00.000Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.patagonia.com
 spec: webdesignhot/0.2
 profile: catalog

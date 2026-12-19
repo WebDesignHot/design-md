@@ -3,7 +3,7 @@ name: Mayo Clinic
 tagline: 'Healthcare trust system with white institutional nav, cinematic care hero, blue service actions, and yellow notice band.'
 updated_at: 2026-07-09T13:19:00+12:00
 published_at: 2026-07-09T13:19:00+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.mayoclinic.org
 spec: webdesignhot/0.2
 profile: catalog

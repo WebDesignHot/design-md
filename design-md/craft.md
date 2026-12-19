@@ -3,7 +3,7 @@ name: Craft
 tagline: Warm-white canvas, an Untitled Serif display over Untitled Sans body, near-black ink, and full-pill CTAs — a notes app dressed as a fine-press editorial.
 updated_at: 2026-05-29T21:45:07.329Z
 published_at: 2026-05-29T21:45:07.329Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.craft.do
 spec: webdesignhot/0.2
 profile: catalog

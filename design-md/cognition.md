@@ -3,7 +3,7 @@ name: Cognition
 tagline: 'Research-lab monochrome — warm off-white, grotesk display, serif body, sharp 0px black.'
 updated_at: 2026-05-29T21:43:35.496Z
 published_at: 2026-05-29T21:43:35.496Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://cognition.ai
 spec: webdesignhot/0.2
 profile: catalog

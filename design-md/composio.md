@@ -3,7 +3,7 @@ name: Composio
 tagline: Near-black canvas with deep-electric-blue voltage and a 2x2 terminal-mockup hero — agent infrastructure dressed as developer instrumentation.
 updated_at: 2026-05-03T20:43:35+12:00
 published_at: 2026-05-03T20:43:35+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://composio.dev
 spec: webdesignhot/0.2
 profile: catalog

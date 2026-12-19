@@ -3,7 +3,7 @@ name: Figma
 tagline: Bright multi-color section bands with figmaSans display and figmaMono eyebrows — a marketing site that designs in scenes.
 updated_at: 2026-05-04T20:53:02+12:00
 published_at: 2026-05-03T10:27:49+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.figma.com
 spec: webdesignhot/0.2
 profile: catalog

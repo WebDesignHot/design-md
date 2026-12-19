@@ -3,7 +3,7 @@ name: Bear
 tagline: Off-white canvas, a custom bearsans display, a red bear icon, and tealish handwritten underlines — a Markdown notes app dressed as a Mac Pro magazine.
 updated_at: 2026-05-05T14:31:15+12:00
 published_at: 2026-05-03T16:32:19+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://bear.app
 spec: webdesignhot/0.2
 profile: catalog

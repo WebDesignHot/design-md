@@ -3,7 +3,7 @@ name: GitHub
 tagline: Dark-canvas developer-platform marketing — Mona Sans variable headings, lime-green accent, near-black ground.
 updated_at: 2026-05-06T15:27:43+12:00
 published_at: 2026-05-03T10:27:49+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://github.com
 spec: webdesignhot/0.2
 profile: catalog

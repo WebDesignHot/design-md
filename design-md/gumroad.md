@@ -3,7 +3,7 @@ name: Gumroad
 tagline: Hot pink `#ff90e8` on cream, ABC Favorit at 96px, hard black borders and offset shadows — neo-brutalist creator commerce.
 updated_at: 2026-05-28T23:12:32.659Z
 published_at: 2026-05-28T23:12:32.659Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://gumroad.com
 spec: webdesignhot/0.2
 profile: catalog

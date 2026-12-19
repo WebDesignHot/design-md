@@ -3,7 +3,7 @@ name: American Express
 tagline: White-canvas premium-restraint membership UI — signature Amex Blue accent, near-black editorial type, concierge-tier hierarchy.
 updated_at: 2026-05-27T23:16:23.760Z
 published_at: 2026-05-27T23:16:23.760Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.americanexpress.com
 spec: webdesignhot/0.2
 profile: catalog

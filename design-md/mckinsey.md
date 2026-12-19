@@ -3,7 +3,7 @@ name: McKinsey & Company
 tagline: 'High-contrast editorial consulting system with midnight navigation, oversized serif questions, and cobalt actions.'
 updated_at: 2026-07-26T12:00:00+12:00
 published_at: 2026-07-26T12:00:00+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.mckinsey.com
 spec: webdesignhot/0.2
 profile: catalog

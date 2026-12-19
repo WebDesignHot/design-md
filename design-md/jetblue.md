@@ -3,7 +3,7 @@ name: JetBlue
 tagline: JetBlue Blue on white — friendly aviation with a custom rounded sans, Mint cabin orange accent, lower-case microcopy.
 updated_at: 2026-05-08T00:00:00.000Z
 published_at: 2026-05-07T20:02:08.385Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.jetblue.com
 spec: webdesignhot/0.2
 profile: catalog

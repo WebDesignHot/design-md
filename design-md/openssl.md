@@ -3,7 +3,7 @@ name: "OpenSSL"
 tagline: "Public-interest security expressed through quiet space and clear mission."
 updated_at: 2026-08-23T11:57:38.568Z
 published_at: 2026-08-23T11:57:38.568Z
-author: webdesignhot
+author: WebDesignHot
 source_url: "https://www.openssl.org/"
 spec: webdesignhot/0.2
 profile: catalog

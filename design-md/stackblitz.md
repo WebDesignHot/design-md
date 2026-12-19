@@ -3,7 +3,7 @@ name: StackBlitz
 tagline: Electric blue `#1574ef` on a graphite `#1c1f25` canvas — the in-browser IDE that built Bolt.
 updated_at: 2026-05-29T00:00:00.000Z
 published_at: 2026-05-28T23:12:19.064Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://stackblitz.com
 spec: webdesignhot/0.2
 profile: catalog

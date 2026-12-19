@@ -3,7 +3,7 @@ name: Rainbow
 tagline: White canvas, SF Pro Rounded Black at 96px, and a pink-orange-blue-purple rainbow — the friendliest Ethereum wallet onchain.
 updated_at: 2026-05-28T23:13:41.757Z
 published_at: 2026-05-28T23:13:41.757Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://rainbow.me
 spec: webdesignhot/0.2
 profile: catalog

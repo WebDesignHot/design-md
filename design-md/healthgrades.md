@@ -3,7 +3,7 @@ name: Healthgrades
 tagline: "Provider discovery organized around search, trust, and next steps."
 updated_at: 2026-08-05T01:25:48.961Z
 published_at: 2026-08-05T01:25:48.961Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.healthgrades.com/
 spec: webdesignhot/0.2
 profile: catalog

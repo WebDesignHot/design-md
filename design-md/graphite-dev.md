@@ -3,7 +3,7 @@ name: Graphite
 tagline: Near-black developer canvas — Matter type, near-white ink, one clean blue, 8px CTAs.
 updated_at: 2026-05-28T23:12:23.528Z
 published_at: 2026-05-28T23:12:23.528Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://graphite.dev
 spec: webdesignhot/0.2
 profile: catalog

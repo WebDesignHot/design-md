@@ -1,9 +1,9 @@
 ---
 name: Glean
-tagline: White enterprise canvas, near-black indigo headlines, and one electric #343ced — Work AI dressed for the boardroom.
+tagline: 'White enterprise canvas, near-black indigo headlines, and one electric #343ced — Work AI dressed for the boardroom.'
 updated_at: 2026-05-29T21:43:31.398Z
 published_at: 2026-05-29T21:43:31.398Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.glean.com
 spec: webdesignhot/0.2
 profile: catalog

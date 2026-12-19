@@ -3,7 +3,7 @@ name: Lowe's
 tagline: Signature navy blue on white canvas — residential-DIY warmth rendered as big-box retail.
 updated_at: 2026-05-28T00:00:00+12:00
 published_at: 2026-05-28T00:00:00+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.lowes.com
 spec: webdesignhot/0.2
 profile: catalog

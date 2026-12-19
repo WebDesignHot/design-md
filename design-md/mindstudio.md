@@ -3,7 +3,7 @@ name: MindStudio
 tagline: 'White navigation shell around a dark gradient agent story with crisp blue CTAs.'
 updated_at: 2026-07-08T21:20:00+12:00
 published_at: 2026-07-08T21:20:00+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.mindstudio.ai
 spec: webdesignhot/0.2
 profile: catalog

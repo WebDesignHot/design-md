@@ -1,9 +1,9 @@
 ---
 name: Lemon Squeezy
-tagline: A dark hero with white Circular display, signature lemon-yellow #ffc233 accent, and very-rounded 40px white pill CTAs — playful-but-pro payments for software.
+tagline: 'A dark hero with white Circular display, signature lemon-yellow #ffc233 accent, and very-rounded 40px white pill CTAs — playful-but-pro payments for software.'
 updated_at: 2026-05-29T00:00:00.000Z
 published_at: 2026-05-28T23:12:35.496Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.lemonsqueezy.com
 spec: webdesignhot/0.2
 profile: catalog

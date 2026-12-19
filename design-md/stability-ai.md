@@ -3,7 +3,7 @@ name: Stability AI
 tagline: A near-black studio floor where Archivo headlines run light and a single lavender pill carries the only colour.
 updated_at: 2026-05-29T21:43:44.558Z
 published_at: 2026-05-29T21:43:44.558Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://stability.ai
 spec: webdesignhot/0.2
 profile: catalog

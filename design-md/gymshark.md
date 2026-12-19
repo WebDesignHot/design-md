@@ -3,7 +3,7 @@ name: Gymshark
 tagline: Pure white canvas, black ink, Montserrat bold display over Roboto body — every CTA a fully-rounded 56px pill.
 updated_at: 2026-05-28T23:13:29.776Z
 published_at: 2026-05-28T23:13:29.776Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.gymshark.com
 spec: webdesignhot/0.2
 profile: catalog

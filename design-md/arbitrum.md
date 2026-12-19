@@ -3,7 +3,7 @@ name: Arbitrum
 tagline: Arbitrum Blue on white — Layer 2 chain marketing with Inter sans, structured grids, sophisticated-restraint contrasted with Solana's cinematic.
 updated_at: 2026-05-08T00:00:00.000Z
 published_at: 2026-05-07T20:02:51.929Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://arbitrum.io
 spec: webdesignhot/0.2
 profile: catalog

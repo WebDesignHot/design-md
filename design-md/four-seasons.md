@@ -3,7 +3,7 @@ name: Four Seasons Hotels and Resorts
 tagline: Cinematic luxury hospitality in full-bleed imagery, fine editorial serif type, and exact black-white controls.
 updated_at: 2026-08-03T06:35:00.000Z
 published_at: 2026-08-03T06:35:00.000Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.fourseasons.com/
 spec: webdesignhot/0.2
 profile: catalog

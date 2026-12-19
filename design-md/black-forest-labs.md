@@ -3,7 +3,7 @@ name: Black Forest Labs
 tagline: Frontier-lab monochrome — stark white canvas, dark hero, near-black green-tint type, Instrument Sans at 500 throughout.
 updated_at: 2026-05-29T21:43:46.909Z
 published_at: 2026-05-29T21:43:46.909Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://bfl.ai
 spec: webdesignhot/0.2
 profile: catalog

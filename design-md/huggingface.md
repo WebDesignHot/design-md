@@ -3,7 +3,7 @@ name: Hugging Face
 tagline: AI community canvas — deep blue-black ground, Source Sans Pro headlines, pill auth + 8px tile cards.
 updated_at: 2026-05-05T14:31:15+12:00
 published_at: 2026-05-03T10:27:49+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://huggingface.co
 spec: webdesignhot/0.2
 profile: catalog

@@ -3,7 +3,7 @@ name: Shortwave
 tagline: A dark AI-email canvas with Poppins display weight and one electric blue — Inbox rebuilt by the people who built it.
 updated_at: 2026-05-28T23:12:53.511Z
 published_at: 2026-05-28T23:12:53.511Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.shortwave.com
 spec: webdesignhot/0.2
 profile: catalog

@@ -3,7 +3,7 @@ name: Walmart
 tagline: Spark-yellow on big-box blue, Antonio Display + Bogle sans — everyday low prices made loud.
 updated_at: 2026-05-03T21:06:23+12:00
 published_at: 2026-05-03T21:06:23+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.walmart.com
 spec: webdesignhot/0.2
 profile: catalog

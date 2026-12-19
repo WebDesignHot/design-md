@@ -1,9 +1,9 @@
 ---
 name: Snowflake
-tagline: Deeper cyan #249EDC pill CTAs over a white canvas — the AI Data Cloud rendered in Texta black-weight broadsheet headlines and the snowflake glyph as the literal brand mark.
+tagline: 'Deeper cyan #249EDC pill CTAs over a white canvas — the AI Data Cloud rendered in Texta black-weight broadsheet headlines and the snowflake glyph as the literal brand mark.'
 updated_at: 2026-05-28T00:00:00+12:00
 published_at: 2026-05-28T00:00:00+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.snowflake.com
 spec: webdesignhot/0.2
 profile: catalog

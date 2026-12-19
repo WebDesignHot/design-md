@@ -3,7 +3,7 @@ name: Sketch
 tagline: "A focused product-design workspace built from clarity and craft."
 updated_at: 2026-08-05T01:25:54.137Z
 published_at: 2026-08-05T01:25:54.137Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.sketch.com/
 spec: webdesignhot/0.2
 profile: catalog

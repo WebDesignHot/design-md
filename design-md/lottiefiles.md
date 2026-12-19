@@ -3,7 +3,7 @@ name: LottieFiles
 tagline: 'White-canvas animation studio — DM Sans display at 96px, Inter body, near-black text, one signature teal #019d91.'
 updated_at: 2026-05-29T21:44:51.485Z
 published_at: 2026-05-29T21:44:51.485Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://lottiefiles.com
 spec: webdesignhot/0.2
 profile: catalog

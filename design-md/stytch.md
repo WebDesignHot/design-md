@@ -3,7 +3,7 @@ name: Stytch
 tagline: Paper-cream canvas with Booton display + Chivo Mono body — passwordless-modern auth, joined Twilio.
 updated_at: 2026-05-04T21:19:12+12:00
 published_at: 2026-05-04T21:19:12+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://stytch.com
 spec: webdesignhot/0.2
 profile: catalog

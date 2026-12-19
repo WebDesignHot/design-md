@@ -3,7 +3,7 @@ name: United Airlines
 tagline: 'Navy travel utility with bright-blue account actions, white booking panels, and task-first flight controls.'
 updated_at: 2026-07-26T12:00:00+12:00
 published_at: 2026-07-26T12:00:00+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.united.com
 spec: webdesignhot/0.2
 profile: catalog

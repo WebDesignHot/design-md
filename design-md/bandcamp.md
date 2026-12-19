@@ -3,7 +3,7 @@ name: Bandcamp
 tagline: Bandcamp Cyan + Helvetica — indie-music marketplace honesty, no streaming-platform polish, no algorithmic carousels.
 updated_at: 2026-05-08T00:00:00.000Z
 published_at: 2026-05-08T00:00:00.000Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://bandcamp.com
 spec: webdesignhot/0.2
 profile: catalog

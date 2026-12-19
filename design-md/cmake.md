@@ -3,7 +3,7 @@ name: "CMake"
 tagline: "Cross-platform build infrastructure with green tooling and blue trust."
 updated_at: 2026-08-05T04:55:49.082Z
 published_at: 2026-08-05T04:55:49.082Z
-author: webdesignhot
+author: WebDesignHot
 source_url: "https://cmake.org/"
 spec: webdesignhot/0.2
 profile: catalog

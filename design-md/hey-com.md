@@ -3,7 +3,7 @@ name: HEY
 tagline: 'Warm-white canvas, deep purple-ink, and a crayon-box of saturated pastels — opinionated email dressed as a friendly poster.'
 updated_at: 2026-05-28T23:12:50.068Z
 published_at: 2026-05-28T23:12:50.068Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.hey.com
 spec: webdesignhot/0.2
 profile: catalog

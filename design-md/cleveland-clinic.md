@@ -3,7 +3,7 @@ name: Cleveland Clinic
 tagline: Hospital-grade navigation and health guidance in open white space, authoritative blue, and highly readable type.
 updated_at: 2026-08-03T06:33:00.000Z
 published_at: 2026-08-03T06:33:00.000Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://my.clevelandclinic.org/
 spec: webdesignhot/0.2
 profile: catalog

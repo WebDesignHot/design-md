@@ -1,9 +1,9 @@
 ---
 name: Allbirds
-tagline: Oatmeal-canvas eco-minimalism — Geograph sans on warm #ece9e2, sharp corners, natural-green accent.
+tagline: 'Oatmeal-canvas eco-minimalism — Geograph sans on warm #ece9e2, sharp corners, natural-green accent.'
 updated_at: 2026-05-28T23:12:59.511Z
 published_at: 2026-05-28T23:12:59.511Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.allbirds.com
 spec: webdesignhot/0.2
 profile: catalog

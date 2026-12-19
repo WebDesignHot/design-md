@@ -3,7 +3,7 @@ name: Sourcegraph
 tagline: Near-black code-intelligence canvas — PolySans display, coral-red accent, big quiet headlines.
 updated_at: 2026-05-28T22:15:59.462Z
 published_at: 2026-05-28T22:15:59.462Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://sourcegraph.com
 spec: webdesignhot/0.2
 profile: catalog

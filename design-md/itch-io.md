@@ -3,7 +3,7 @@ name: itch.io
 tagline: Independent game discovery in a dense gray catalog, compact Lato type, and direct red community links.
 updated_at: 2026-08-03T06:38:00.000Z
 published_at: 2026-08-03T06:38:00.000Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://itch.io/
 spec: webdesignhot/0.2
 profile: catalog

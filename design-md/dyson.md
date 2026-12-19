@@ -3,7 +3,7 @@ name: Dyson
 tagline: Engineering-greyscale on white — Dyson Futura Light at 44px (weight `300`, never bold), body ink `#333` not pure black, zero-radius CTAs with a fluid-dynamics ripple hover, and a single magenta accent reserved for haircare. The web brand of an engineering company that refuses to look like a marketing site.
 updated_at: 2026-05-09T00:00:00.000Z
 published_at: 2026-05-09T00:00:00.000Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.dyson.com
 spec: webdesignhot/0.2
 profile: catalog

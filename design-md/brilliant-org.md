@@ -3,7 +3,7 @@ name: Brilliant
 tagline: STEM education with playful diagram-energy — warm coral CTA on near-black, custom Brilliant Sans, illustrated geometry as hero.
 updated_at: 2026-05-08T00:00:00.000Z
 published_at: 2026-05-07T20:02:18.801Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://brilliant.org
 spec: webdesignhot/0.2
 profile: catalog

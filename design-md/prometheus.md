@@ -3,7 +3,7 @@ name: "Prometheus"
 tagline: "Metrics-first observability with a precise orange signal."
 updated_at: 2026-08-05T04:56:00.740Z
 published_at: 2026-08-05T04:56:00.740Z
-author: webdesignhot
+author: WebDesignHot
 source_url: "https://prometheus.io/"
 spec: webdesignhot/0.2
 profile: catalog

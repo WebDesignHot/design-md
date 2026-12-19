@@ -3,7 +3,7 @@ name: Blizzard Entertainment
 tagline: Cinematic franchise art on midnight navy, framed by cool blue actions and rounded high-confidence controls.
 updated_at: 2026-08-03T05:54:39.000Z
 published_at: 2026-08-03T05:54:39.000Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.blizzard.com/en-us/
 spec: webdesignhot/0.2
 profile: catalog

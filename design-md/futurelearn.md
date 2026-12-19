@@ -3,7 +3,7 @@ name: FutureLearn
 tagline: "Bright social learning journeys shaped by courses and community."
 updated_at: 2026-08-05T01:25:44.561Z
 published_at: 2026-08-05T01:25:44.561Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.futurelearn.com/
 spec: webdesignhot/0.2
 profile: catalog

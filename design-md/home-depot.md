@@ -3,7 +3,7 @@ name: The Home Depot
 tagline: Signature orange on white, Helvetica bold — hardware-aisle signage as a web storefront.
 updated_at: 2026-05-27T23:16:12.405Z
 published_at: 2026-05-27T23:16:12.405Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.homedepot.com
 spec: webdesignhot/0.2
 profile: catalog

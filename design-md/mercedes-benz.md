@@ -1,9 +1,9 @@
 ---
 name: Mercedes-Benz
-tagline: Three-pointed-star authority — MBCorpo on near-black canvas, silver-blue #00adef accent, tracked uppercase nav.
+tagline: 'Three-pointed-star authority — MBCorpo on near-black canvas, silver-blue #00adef accent, tracked uppercase nav.'
 updated_at: 2026-05-05T20:10:49+12:00
 published_at: 2026-05-05T20:10:49+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.mercedes-benz.com
 spec: webdesignhot/0.2
 profile: catalog

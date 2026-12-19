@@ -3,7 +3,7 @@ name: Deliveroo
 tagline: Deliveroo Teal on white — food-delivery design at maximum saturation, custom Roo Sans, kangaroo-mark mascot energy.
 updated_at: 2026-05-08T00:00:00.000Z
 published_at: 2026-05-07T20:02:36.853Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://deliveroo.co.uk
 spec: webdesignhot/0.2
 profile: catalog

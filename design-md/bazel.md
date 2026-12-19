@@ -3,7 +3,7 @@ name: "Bazel"
 tagline: "Fast, correct builds for large multi-language codebases."
 updated_at: 2026-08-05T04:55:52.959Z
 published_at: 2026-08-05T04:55:52.959Z
-author: webdesignhot
+author: WebDesignHot
 source_url: "https://bazel.build/"
 spec: webdesignhot/0.2
 profile: catalog

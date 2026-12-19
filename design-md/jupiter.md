@@ -3,7 +3,7 @@ name: Jupiter
 tagline: Jupiter lime on near-black — Solana DeFi aggregator with Inter, a cat-in-space mascot, and playful pill-CTA energy.
 updated_at: 2026-05-28T23:13:47.824Z
 published_at: 2026-05-28T23:13:47.824Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://jup.ag
 spec: webdesignhot/0.2
 profile: catalog

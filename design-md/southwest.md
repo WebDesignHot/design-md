@@ -3,7 +3,7 @@ name: Southwest Airlines
 tagline: Heart-warm low-cost airline — Southwest Sans on light grey, yellow CTA voltage with navy ink, sharp 2px corners.
 updated_at: 2026-05-28T22:15:47.760Z
 published_at: 2026-05-28T22:15:47.760Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.southwest.com
 spec: webdesignhot/0.2
 profile: catalog
