@@ -3,7 +3,7 @@ name: Granola
 tagline: White paper, a custom Quadrant book serif, and an olive-green CTA — an AI notepad that dresses like a stationery shop.
 updated_at: 2026-05-05T10:17:17+12:00
 published_at: 2026-05-03T16:32:19+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.granola.ai
 spec: webdesignhot/0.2
 profile: catalog

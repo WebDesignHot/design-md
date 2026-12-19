@@ -3,7 +3,7 @@ name: Canva
 tagline: "A bright creative toolkit where templates turn intent into output."
 updated_at: 2026-08-05T01:25:51.586Z
 published_at: 2026-08-05T01:25:51.586Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.canva.com/
 spec: webdesignhot/0.2
 profile: catalog

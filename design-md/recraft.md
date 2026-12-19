@@ -3,7 +3,7 @@ name: Recraft
 tagline: A jet-black studio where ABC Gravity Condensed slams the headline at weight 900 and a single electric-lime CTA does all the shouting.
 updated_at: 2026-05-29T00:00:00.000Z
 published_at: 2026-05-28T23:11:27.326Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.recraft.ai
 spec: webdesignhot/0.2
 profile: catalog

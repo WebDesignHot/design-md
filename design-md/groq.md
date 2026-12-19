@@ -3,7 +3,7 @@ name: Groq
 tagline: 'Warm off-white canvas, light-weight Space Grotesk, and a single hot `#f43e01` orange — speed-obsessed AI inference.'
 updated_at: 2026-05-28T22:16:06.555Z
 published_at: 2026-05-28T22:16:06.555Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://groq.com
 spec: webdesignhot/0.2
 profile: catalog

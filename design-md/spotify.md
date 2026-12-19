@@ -3,7 +3,7 @@ name: Spotify
 tagline: Electric `#1ed760` green on near-black canvas with Spotify Mix sans — the canonical streaming-audio tile grid.
 updated_at: 2026-05-04T14:57:35+12:00
 published_at: 2026-05-04T14:57:35+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://spotify.com
 spec: webdesignhot/0.2
 profile: catalog

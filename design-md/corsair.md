@@ -3,7 +3,7 @@ name: Corsair
 tagline: Yellow `#ffff00` lightning on black with Roboto — RGB-everything peripherals and PC components.
 updated_at: 2026-05-05T10:17:17+12:00
 published_at: 2026-05-05T10:17:17+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.corsair.com
 spec: webdesignhot/0.2
 profile: catalog

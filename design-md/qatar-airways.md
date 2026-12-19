@@ -3,7 +3,7 @@ name: Qatar Airways
 tagline: 'Cinematic travel luxury with burgundy identity, airy gray surfaces, light serif-like display type, and white pill actions.'
 updated_at: 2026-07-26T12:00:00+12:00
 published_at: 2026-07-26T12:00:00+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.qatarairways.com
 spec: webdesignhot/0.2
 profile: catalog

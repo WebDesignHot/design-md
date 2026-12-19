@@ -3,7 +3,7 @@ name: dYdX
 tagline: 'Pure-black canvas, Satoshi-compressed display, and one signature indigo-purple #7774ff CTA — a pro-trader perps terminal as a brand.'
 updated_at: 2026-05-28T23:13:57.213Z
 published_at: 2026-05-28T23:13:57.213Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://dydx.exchange
 spec: webdesignhot/0.2
 profile: catalog

@@ -3,7 +3,7 @@ name: GitLab
 tagline: Light DevOps-platform marketing — GitLab Sans, near-black ink, oversized 96px headlines, tanuki-orange accent.
 updated_at: 2026-05-28T23:11:49.553Z
 published_at: 2026-05-28T23:11:49.553Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://about.gitlab.com
 spec: webdesignhot/0.2
 profile: catalog

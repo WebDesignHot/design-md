@@ -3,7 +3,7 @@ name: Luma AI
 tagline: A cinematic black screening room that opens into a white studio — Graphik set tight, every CTA a full white pill.
 updated_at: 2026-05-29T00:00:00.000Z
 published_at: 2026-05-28T23:11:02.842Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://lumalabs.ai
 spec: webdesignhot/0.2
 profile: catalog

@@ -3,7 +3,7 @@ name: Ritual
 tagline: 'Visible-supply-chain wellness — white lab canvas, Ritual Navy #142b6f everywhere, CircularXX, 25px rounded CTAs, warm yellow as the one accent.'
 updated_at: 2026-05-28T23:13:34.023Z
 published_at: 2026-05-28T23:13:34.023Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://ritual.com
 spec: webdesignhot/0.2
 profile: catalog

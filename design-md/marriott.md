@@ -3,7 +3,7 @@ name: Marriott
 tagline: Luxury-hospitality restraint — Caudex serif for editorial moments, off-white canvas, gold-bronze CTA, photographed-resort hero.
 updated_at: 2026-05-08T00:00:00.000Z
 published_at: 2026-05-07T20:01:51.021Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.marriott.com
 spec: webdesignhot/0.2
 profile: catalog

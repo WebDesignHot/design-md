@@ -3,7 +3,7 @@ name: Our Place
 tagline: Warm-heritage cookware DTC — Cheltenham serif at light 300 on a cream canvas, terracotta SHOP NOW CTAs, Plaid body.
 updated_at: 2026-05-29T21:45:30.347Z
 published_at: 2026-05-29T21:45:30.347Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://fromourplace.com
 spec: webdesignhot/0.2
 profile: catalog

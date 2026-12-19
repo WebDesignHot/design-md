@@ -3,7 +3,7 @@ name: Chase
 tagline: 'Trust-institutional banking UI — white canvas, near-black ink, bright-blue primary + green secondary CTAs in Open Sans.'
 updated_at: 2026-05-28T22:15:06.661Z
 published_at: 2026-05-28T22:15:06.661Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.chase.com
 spec: webdesignhot/0.2
 profile: catalog

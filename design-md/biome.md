@@ -3,7 +3,7 @@ name: Biome
 tagline: 'A white-canvas Rust toolchain page where one deep azure blue does all the work.'
 updated_at: 2026-05-29T00:00:00.000Z
 published_at: 2026-05-28T23:12:12.523Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://biomejs.dev
 spec: webdesignhot/0.2
 profile: catalog

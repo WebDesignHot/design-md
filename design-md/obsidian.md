@@ -3,7 +3,7 @@ name: Obsidian
 tagline: Near-black canvas, near-white text, a single electric-purple CTA and a crystal mark — a local-first knowledge base that looks like the editor it ships.
 updated_at: 2026-05-28T23:12:43.991Z
 published_at: 2026-05-28T23:12:43.991Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://obsidian.md
 spec: webdesignhot/0.2
 profile: catalog

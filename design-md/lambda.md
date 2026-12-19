@@ -1,9 +1,9 @@
 ---
 name: Lambda
-tagline: Near-black #0b0b0b canvas, Suisse Intl at 117px over Suisse Intl Mono body, with a signature indigo #6236f4 and cream #e7e6d9 — sharp-cornered superintelligence-cloud infra.
+tagline: 'Near-black #0b0b0b canvas, Suisse Intl at 117px over Suisse Intl Mono body, with a signature indigo #6236f4 and cream #e7e6d9 — sharp-cornered superintelligence-cloud infra.'
 updated_at: 2026-05-29T21:44:03.151Z
 published_at: 2026-05-29T21:44:03.151Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://lambda.ai
 spec: webdesignhot/0.2
 profile: catalog

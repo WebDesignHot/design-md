@@ -3,7 +3,7 @@ name: PostgreSQL
 tagline: "Open database documentation with calm blue trust and community depth."
 updated_at: 2026-08-05T01:54:44.676Z
 published_at: 2026-08-05T01:54:44.676Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.postgresql.org/
 spec: webdesignhot/0.2
 profile: catalog

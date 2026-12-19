@@ -3,7 +3,7 @@ name: Headway
 tagline: 'Soft mint healthcare marketplace with green actions, calm serif-like display, and practical insurance search forms.'
 updated_at: 2026-07-09T12:56:00+12:00
 published_at: 2026-07-09T12:56:00+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://headway.co
 spec: webdesignhot/0.2
 profile: catalog

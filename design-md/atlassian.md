@@ -3,7 +3,7 @@ name: Atlassian
 tagline: Enterprise-blue corporate canvas — signature Atlassian Blue, Charlie display type, four-product mark.
 updated_at: 2026-05-27T23:16:39.404Z
 published_at: 2026-05-27T23:16:39.404Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.atlassian.com
 spec: webdesignhot/0.2
 profile: catalog

@@ -3,7 +3,7 @@ name: Netlify
 tagline: 'White canvas, dark hero, Figtree-heavy 800 display — electric-teal pill CTAs, indigo links.'
 updated_at: 2026-05-29T21:44:05.216Z
 published_at: 2026-05-29T21:44:05.216Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.netlify.com
 spec: webdesignhot/0.2
 profile: catalog

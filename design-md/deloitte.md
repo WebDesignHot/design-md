@@ -3,7 +3,7 @@ name: Deloitte
 tagline: Big-4 gravitas — pure-white canvas, true-black ink, Open Sans at light 300, and the signature green dot.
 updated_at: 2026-05-28T22:15:42.806Z
 published_at: 2026-05-28T22:15:42.806Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.deloitte.com
 spec: webdesignhot/0.2
 profile: catalog

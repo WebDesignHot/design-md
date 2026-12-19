@@ -3,7 +3,7 @@ name: OpenTable
 tagline: 'Restaurant booking interface with BrandonText typography, red reservation actions, compact filters, and live availability cards.'
 updated_at: 2026-07-09T13:18:00+12:00
 published_at: 2026-07-09T13:18:00+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.opentable.com
 spec: webdesignhot/0.2
 profile: catalog

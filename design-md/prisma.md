@@ -3,7 +3,7 @@ name: Prisma
 tagline: 'White-paper canvas, navy ink, a single confident teal — the type-safe data layer dressed as documentation.'
 updated_at: 2026-05-29T21:44:11.907Z
 published_at: 2026-05-29T21:44:11.907Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.prisma.io
 spec: webdesignhot/0.2
 profile: catalog

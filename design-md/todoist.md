@@ -3,7 +3,7 @@ name: Todoist
 tagline: Warm-white canvas, Graphik sans, signature Todoist-red CTA — a task manager that feels calm, friendly, and quietly productive.
 updated_at: 2026-05-29T21:45:00.495Z
 published_at: 2026-05-29T21:45:00.495Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.todoist.com
 spec: webdesignhot/0.2
 profile: catalog

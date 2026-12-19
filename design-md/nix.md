@@ -3,7 +3,7 @@ name: "Nix"
 tagline: "Reproducible packages and declarative builds for every system."
 updated_at: 2026-08-05T04:56:02.737Z
 published_at: 2026-08-05T04:56:02.737Z
-author: webdesignhot
+author: WebDesignHot
 source_url: "https://nixos.org/"
 spec: webdesignhot/0.2
 profile: catalog

@@ -3,7 +3,7 @@ name: Motion
 tagline: AI-calendar productivity in green-and-purple — Inter at modest weights with a green-to-purple voltage gradient signaling the AI scheduler, anchored by a clean white canvas.
 updated_at: 2026-05-05T19:20:38+12:00
 published_at: 2026-05-05T10:17:17+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://usemotion.com
 spec: webdesignhot/0.2
 profile: catalog

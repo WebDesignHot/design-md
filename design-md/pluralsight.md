@@ -3,7 +3,7 @@ name: Pluralsight
 tagline: "Magenta-led skills training with an enterprise learning rhythm."
 updated_at: 2026-08-05T01:25:38.054Z
 published_at: 2026-08-05T01:25:38.054Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.pluralsight.com/
 spec: webdesignhot/0.2
 profile: catalog

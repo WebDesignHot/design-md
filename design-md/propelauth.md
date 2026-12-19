@@ -3,7 +3,7 @@ name: PropelAuth
 tagline: White canvas with SF Pro Rounded display 60/900 + deep-navy ink — B2B multi-tenant auth with Apple-tinted polish.
 updated_at: 2026-05-04T21:19:12+12:00
 published_at: 2026-05-04T21:08:09+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://propelauth.com
 spec: webdesignhot/0.2
 profile: catalog

@@ -3,7 +3,7 @@ name: Nintendo
 tagline: Joyful red on paper-white — Nintendo's site is the toy-aisle of the web, illustration-rich and refusal-of-darkness intentional.
 updated_at: 2026-05-08T00:00:00.000Z
 published_at: 2026-05-07T20:01:43.787Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.nintendo.com
 spec: webdesignhot/0.2
 profile: catalog

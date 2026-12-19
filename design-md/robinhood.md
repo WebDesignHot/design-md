@@ -3,7 +3,7 @@ name: Robinhood
 tagline: Chartreuse `#CCFF00` lime on a black `#000` canvas, Martina Plantijn serif headlines paired with Capsule Sans Text — financial-editorial register, not tech-app sans.
 updated_at: 2026-05-28T00:00:00.000Z
 published_at: 2026-05-28T00:00:00.000Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://robinhood.com
 spec: webdesignhot/0.2
 profile: catalog

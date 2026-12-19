@@ -3,7 +3,7 @@ name: ClassPass
 tagline: Wellness-marketplace energy — coral-pink CTA on warm white, GT America sans, photographed-class-as-hero pattern.
 updated_at: 2026-05-08T00:00:00.000Z
 published_at: 2026-05-07T20:02:32.215Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://classpass.com
 spec: webdesignhot/0.2
 profile: catalog

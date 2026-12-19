@@ -3,7 +3,7 @@ name: Liquid Death
 tagline: Black canvas, condensed all-caps Acumin Pro, stark black-and-white — heavy-metal brutalism for canned water.
 updated_at: 2026-05-29T21:45:25.880Z
 published_at: 2026-05-29T21:45:25.880Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://liquiddeath.com
 spec: webdesignhot/0.2
 profile: catalog

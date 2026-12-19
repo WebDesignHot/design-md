@@ -3,7 +3,7 @@ name: Trigger.dev
 tagline: 'Background jobs in the dark — Satoshi on near-black, one electric lime for action.'
 updated_at: 2026-05-29T21:44:19.911Z
 published_at: 2026-05-29T21:44:19.911Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://trigger.dev
 spec: webdesignhot/0.2
 profile: catalog

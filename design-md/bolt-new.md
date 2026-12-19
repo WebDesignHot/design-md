@@ -3,7 +3,7 @@ name: Bolt
 tagline: 'An electric-blue command line for the web — StackBlitz''s AI builder on a near-black #1e1e21 canvas, Inter Display, builder''s register.'
 updated_at: 2026-05-28T23:11:25.190Z
 published_at: 2026-05-28T23:11:25.190Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://bolt.new
 spec: webdesignhot/0.2
 profile: catalog

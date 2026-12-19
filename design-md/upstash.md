@@ -3,7 +3,7 @@ name: Upstash
 tagline: 'Serverless data, daylight calm — a pale-grey canvas, deep green-black type, and one electric Upstash green.'
 updated_at: 2026-05-30T00:00:00.000Z
 published_at: 2026-05-29T21:44:16.080Z
-author: webdesignhot
+author: WebDesignHot
 spec: webdesignhot/0.2
 profile: catalog
 source_url: https://upstash.com

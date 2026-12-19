@@ -3,7 +3,7 @@ name: "curl"
 tagline: "A universal transfer tool with direct navigation and protocol-first density."
 updated_at: 2026-08-23T11:57:40.612Z
 published_at: 2026-08-23T11:57:40.612Z
-author: webdesignhot
+author: WebDesignHot
 source_url: "https://curl.se/"
 spec: webdesignhot/0.2
 profile: catalog

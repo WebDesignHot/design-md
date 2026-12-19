@@ -3,7 +3,7 @@ name: Garmin
 tagline: 'Image-first performance hardware storefront with condensed display type, black-white contrast, and product-specific color.'
 updated_at: 2026-07-26T12:00:00+12:00
 published_at: 2026-07-26T12:00:00+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.garmin.com
 spec: webdesignhot/0.2
 profile: catalog

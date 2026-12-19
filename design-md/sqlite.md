@@ -3,7 +3,7 @@ name: "SQLite"
 tagline: "Small, fast, reliable database design for embedded products."
 updated_at: 2026-08-05T04:55:43.135Z
 published_at: 2026-08-05T04:55:43.135Z
-author: webdesignhot
+author: WebDesignHot
 source_url: "https://www.sqlite.org/"
 spec: webdesignhot/0.2
 profile: catalog

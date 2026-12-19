@@ -3,7 +3,7 @@ name: Wispr Flow
 tagline: Pale lemon-cream paper, EB Garamond at 120px, and a lavender download pill — voice dictation that dresses like a literary journal.
 updated_at: 2026-05-29T21:43:58.866Z
 published_at: 2026-05-29T21:43:58.866Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://wisprflow.ai
 spec: webdesignhot/0.2
 profile: catalog

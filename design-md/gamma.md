@@ -3,7 +3,7 @@ name: Gamma
 tagline: 'White AI creation studio with deep navy type, blue pill CTAs, and surreal pastel previews.'
 updated_at: 2026-07-09T12:52:00+12:00
 published_at: 2026-07-09T12:52:00+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://gamma.app
 spec: webdesignhot/0.2
 profile: catalog

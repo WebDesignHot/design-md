@@ -3,7 +3,7 @@ name: Convex
 tagline: Warm cream canvas, near-black ink, GT America — a reactive backend that dresses like a broadsheet.
 updated_at: 2026-05-29T21:44:09.974Z
 published_at: 2026-05-29T21:44:09.974Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.convex.dev
 spec: webdesignhot/0.2
 profile: catalog

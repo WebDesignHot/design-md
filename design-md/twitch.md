@@ -3,7 +3,7 @@ name: Twitch
 tagline: Purple `#9146ff` on `#0e0e10` canvas with Inter — the live-streaming UI built around chat, raids, and gaming density.
 updated_at: 2026-05-04T14:57:35+12:00
 published_at: 2026-05-04T14:57:35+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://twitch.tv
 spec: webdesignhot/0.2
 profile: catalog

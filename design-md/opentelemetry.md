@@ -3,7 +3,7 @@ name: "OpenTelemetry"
 tagline: "Portable traces, metrics, and logs for observable systems."
 updated_at: 2026-08-05T04:55:58.769Z
 published_at: 2026-08-05T04:55:58.769Z
-author: webdesignhot
+author: WebDesignHot
 source_url: "https://opentelemetry.io/"
 spec: webdesignhot/0.2
 profile: catalog

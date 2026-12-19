@@ -3,7 +3,7 @@ name: Lemonade
 tagline: 'Minimal insurance landing page with serif hero type, grayscale line illustration, and electric pink conversion.'
 updated_at: 2026-07-09T13:17:00+12:00
 published_at: 2026-07-09T13:17:00+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.lemonade.com
 spec: webdesignhot/0.2
 profile: catalog

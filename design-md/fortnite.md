@@ -3,7 +3,7 @@ name: Fortnite
 tagline: Battle-royale design at maximum saturation — neon yellow + electric blue on near-black, Burbank Big condensed display, season-driven brand kaleidoscope.
 updated_at: 2026-05-08T00:00:00.000Z
 published_at: 2026-05-08T00:00:00.000Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.fortnite.com
 spec: webdesignhot/0.2
 profile: catalog

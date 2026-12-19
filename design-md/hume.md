@@ -3,7 +3,7 @@ name: Hume AI
 tagline: 'Warm cream canvas, custom Fellix type, and near-black pill CTAs — voice-AI research presented with humanist calm rather than tech coldness.'
 updated_at: 2026-05-28T23:11:13.340Z
 published_at: 2026-05-28T23:11:13.340Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.hume.ai
 spec: webdesignhot/0.2
 profile: catalog

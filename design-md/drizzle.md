@@ -3,7 +3,7 @@ name: Drizzle ORM
 tagline: 'Near-monochrome white canvas, dark #282b3b controls, and one signature lime-green serpent (#c5f74f) — a no-magic TypeScript ORM.'
 updated_at: 2026-05-30T00:00:00.000Z
 published_at: 2026-05-29T21:44:14.064Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://orm.drizzle.team
 spec: webdesignhot/0.2
 profile: catalog

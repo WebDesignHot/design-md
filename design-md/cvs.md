@@ -3,7 +3,7 @@ name: CVS Health
 tagline: CVS-red heart on a clean white canvas — custom CVS Sans, near-black ink, trustworthy healthcare clarity.
 updated_at: 2026-05-28T22:15:56.999Z
 published_at: 2026-05-28T22:15:56.999Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.cvshealth.com
 spec: webdesignhot/0.2
 profile: catalog

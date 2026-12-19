@@ -3,7 +3,7 @@ name: Uniswap
 tagline: Uniswap Pink on white — DEX design with Basel sans, unicorn-mark whimsy, and rounded-card softness in a usually-brutalist DeFi space.
 updated_at: 2026-05-08T00:00:00.000Z
 published_at: 2026-05-07T20:02:45.378Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://uniswap.org
 spec: webdesignhot/0.2
 profile: catalog

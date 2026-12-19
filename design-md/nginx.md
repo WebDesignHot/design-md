@@ -3,7 +3,7 @@ name: "NGINX"
 tagline: "High-performance web infrastructure in a square, direct documentation system."
 updated_at: 2026-08-23T11:57:25.908Z
 published_at: 2026-08-23T11:57:25.908Z
-author: webdesignhot
+author: WebDesignHot
 source_url: "https://nginx.org/"
 spec: webdesignhot/0.2
 profile: catalog

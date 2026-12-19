@@ -3,7 +3,7 @@ name: Together AI
 tagline: Deep navy on near-white with Inter sans — open-source LLM cloud rendered as developer-platform infrastructure.
 updated_at: 2026-05-06T19:53:28+12:00
 published_at: 2026-05-05T20:18:33+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.together.ai
 spec: webdesignhot/0.2
 profile: catalog

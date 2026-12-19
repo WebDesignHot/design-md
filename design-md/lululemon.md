@@ -3,7 +3,7 @@ name: lululemon
 tagline: Quiet-luxury athleisure — Saans variable on bone-off-white, off-black ink (`#140f0f`, not pure black), pill CTAs on square product cards, mixed-case sentence-cased headlines tracked −4px. The athletic brand that murmurs.
 updated_at: 2026-05-09T00:00:00.000Z
 published_at: 2026-05-09T00:00:00.000Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://shop.lululemon.com
 spec: webdesignhot/0.2
 profile: catalog

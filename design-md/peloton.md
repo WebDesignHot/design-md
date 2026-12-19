@@ -3,7 +3,7 @@ name: Peloton
 tagline: Signature `#cb1e4e` red on midnight ink, Inter display, instructor-led premium-fitness storefront.
 updated_at: 2026-05-05T09:41:09+12:00
 published_at: 2026-05-05T09:41:09+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.onepeloton.com
 spec: webdesignhot/0.2
 profile: catalog

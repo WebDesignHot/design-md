@@ -1,9 +1,9 @@
 ---
 name: Intercom
-tagline: Cream canvas, near-black Saans display, and electric-cobalt #000ce1 — the bold AI-era support brand.
+tagline: 'Cream canvas, near-black Saans display, and electric-cobalt #000ce1 — the bold AI-era support brand.'
 updated_at: 2026-05-29T21:44:35.710Z
 published_at: 2026-05-29T21:44:35.710Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.intercom.com
 spec: webdesignhot/0.2
 profile: catalog

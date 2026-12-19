@@ -3,7 +3,7 @@ name: xAI
 tagline: 'White canvas, Universal Sans, a stark near-black pill, and warm-grey terminal panels — frontier minimalism.'
 updated_at: 2026-05-29T21:43:54.558Z
 published_at: 2026-05-29T21:43:54.558Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://x.ai
 spec: webdesignhot/0.2
 profile: catalog

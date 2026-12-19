@@ -3,7 +3,7 @@ name: On
 tagline: Swiss-engineered monochrome — true-black ink on white, custom On sans, bold 700 heads and 40px full-pill CTAs.
 updated_at: 2026-05-28T23:13:24.739Z
 published_at: 2026-05-28T23:13:24.739Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.on.com
 spec: webdesignhot/0.2
 profile: catalog

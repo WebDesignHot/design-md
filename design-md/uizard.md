@@ -3,7 +3,7 @@ name: Uizard
 tagline: 'Black AI design stage with white Clash Grotesk headlines, purple generation controls, and neon violet depth.'
 updated_at: 2026-07-09T12:53:00+12:00
 published_at: 2026-07-09T12:53:00+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://uizard.io
 spec: webdesignhot/0.2
 profile: catalog

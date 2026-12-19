@@ -3,7 +3,7 @@ name: Minecraft
 tagline: 'Block-built game storefront with charcoal bands, grass green actions, yellow rewards, and edge-to-edge world art.'
 updated_at: 2026-07-26T12:00:00+12:00
 published_at: 2026-07-26T12:00:00+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.minecraft.net
 spec: webdesignhot/0.2
 profile: catalog

@@ -3,7 +3,7 @@ name: "Jenkins"
 tagline: "Open automation with a familiar mascot and a modern technical shell."
 updated_at: 2026-08-23T11:57:43.376Z
 published_at: 2026-08-23T11:57:43.376Z
-author: webdesignhot
+author: WebDesignHot
 source_url: "https://www.jenkins.io/"
 spec: webdesignhot/0.2
 profile: catalog

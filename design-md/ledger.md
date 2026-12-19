@@ -3,7 +3,7 @@ name: Ledger
 tagline: White canvas, Inter at rest, and one unmistakable Ledger Orange on full-pill CTAs — security made calm.
 updated_at: 2026-05-28T23:13:37.854Z
 published_at: 2026-05-28T23:13:37.854Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.ledger.com
 spec: webdesignhot/0.2
 profile: catalog

@@ -3,7 +3,7 @@ name: Ethereum
 tagline: Off-white canvas, ethereum-blue `#1c64f2` voltage, and Inter + serif duet — community-owned protocol as open documentation.
 updated_at: 2026-05-05T19:20:38+12:00
 published_at: 2026-05-05T14:31:15+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://ethereum.org
 spec: webdesignhot/0.2
 profile: catalog

@@ -3,7 +3,7 @@ name: Visa
 tagline: Bright-blue + golden-yellow payment-rail confidence — saturated `#1434CB` primary, ceremonial `#FCC015` yellow on hero pill CTAs, pill geometry throughout, custom visa-font-latin in light/regular weights.
 updated_at: 2026-05-28T12:00:00.000Z
 published_at: 2026-05-28T12:00:00.000Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.visa.com
 spec: webdesignhot/0.2
 profile: catalog

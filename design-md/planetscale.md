@@ -3,7 +3,7 @@ name: PlanetScale
 tagline: 'Pure-black canvas, blood-red accent, mono-set numerals — a database brand styled like a financial terminal.'
 updated_at: 2026-05-05T10:17:17+12:00
 published_at: 2026-05-03T16:32:19+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://planetscale.com
 spec: webdesignhot/0.2
 profile: catalog

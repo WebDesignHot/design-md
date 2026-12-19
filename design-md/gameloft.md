@@ -3,7 +3,7 @@ name: Gameloft
 tagline: "Blue-led mobile game discovery with a catalog built for play."
 updated_at: 2026-08-05T01:28:01.824Z
 published_at: 2026-08-05T01:28:01.824Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.gameloft.com/
 spec: webdesignhot/0.2
 profile: catalog

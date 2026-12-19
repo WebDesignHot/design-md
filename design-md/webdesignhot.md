@@ -1,9 +1,9 @@
 ---
-name: webdesignhot
+name: WebDesignHot
 tagline: AI-era editorial dark — pure black with one acid-lime accent.
 published_at: 2026-05-28T09:06:33+12:00
 updated_at: 2026-05-28T09:06:33+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.webdesignhot.com
 spec: webdesignhot/0.2
 profile: catalog
@@ -31,7 +31,7 @@ aliases:
   ring: focus-ring
 lineage:
   summary: |
-    webdesignhot inherits from a magazine + dev-tool lineage rather than the
+    WebDesignHot inherits from a magazine + dev-tool lineage rather than the
     AI-SaaS purple-gradient cliché. The dark canvas, narrow type tracking,
     and single-accent rule come from Linear and Vercel; the editorial italic
     accent (`<em>` rendered as Instrument Serif italic in brand color) is a
@@ -207,7 +207,7 @@ accessibility:
   text-min-size: 13
   touch-target: 44
 
-dark-mode: 'native — webdesignhot is dark-only by design; no light variant offered. Light theming is available via the AgentKit sibling kit.'
+dark-mode: 'native — WebDesignHot is dark-only by design; no light variant offered. Light theming is available via the AgentKit sibling kit.'
 
 components:
   button-primary:
@@ -825,10 +825,10 @@ appears in a 1-up vs 3-up grid. Default behavior is media-query based.
 
 ### Tone
 
-**Measured, technical, slightly dry.** webdesignhot writes like a
+**Measured, technical, slightly dry.** WebDesignHot writes like a
 design publication, not a startup. Pricing pages read like spec sheets,
-not sales letters. Headlines are imperative and ground-truthed
-(*"Ship your AI agent's landing page <em>this afternoon</em>"*) rather
+not sales letters. Headlines are concrete and ground-truthed
+(*"A landing page where your agent <em>actually works</em>"*) rather
 than aspirational (*"Transform your business with AI"*). Adjectives are
 used sparingly; numbers are used often.
 
@@ -855,7 +855,7 @@ free* (CTA stuffing), *Learn how to…* (passive promise framing).
 
 ## 12. Dark Mode & Theming
 
-webdesignhot is **dark-only by design** — there is no light variant.
+WebDesignHot is **dark-only by design** — there is no light variant.
 The acid-lime accent and editorial-dark canvas are inseparable from
 the brand identity; a light mirror would be a different design system,
 not a theme.
@@ -873,7 +873,7 @@ when the OS is in light mode.
 
 ## 13. Lineage & Influences
 
-webdesignhot inherits from a magazine + dev-tool lineage rather than
+WebDesignHot inherits from a magazine + dev-tool lineage rather than
 the AI-SaaS purple-gradient cliché that dominates 2024 – 2026 startup
 landing pages. The dark canvas, narrow type tracking, and single-accent
 rule come from Linear and Vercel; the editorial italic accent
@@ -952,7 +952,7 @@ selection: rgba(198,244,50,0.30)
 
 ### Example Component Prompts
 
-1. *"Create a hero section in the webdesignhot style: pure black
+1. *"Create a hero section in the WebDesignHot style: pure black
    background, 88px Inter display headline at weight 500, tracking
    -0.04em, with one Instrument Serif italic `<em>` accent in
    `#c6f432` inside the headline. Subtitle is 19px Inter at weight
@@ -960,14 +960,14 @@ selection: rgba(198,244,50,0.30)
    in `#8a8a8a` at 11px / tracking 0.15em with a 6px lime dot to its
    left."*
 
-2. *"Design a pricing card in the webdesignhot style: `#141416`
+2. *"Design a pricing card in the WebDesignHot style: `#141416`
    background, 16px radius, 32px padding, `rgba(255,255,255,0.08)`
    border, no shadow. Featured tier swaps the border to
    `rgba(198,244,50,0.25)` with a 2px lime ribbon at the top. Tier
    name is mono uppercase, price is 48px Inter / 500 / -0.03 tracking,
    features list is 15px Inter / 400."*
 
-3. *"Build a primary button in the webdesignhot style: `#c6f432`
+3. *"Build a primary button in the WebDesignHot style: `#c6f432`
    background, `#0a0a0a` text, 14px Inter / 500, 14/20px padding, 8px
    radius, no border, no shadow. Hover lightens the background to
    `#d2f854` over 150ms — no translate, no scale, no glow."*

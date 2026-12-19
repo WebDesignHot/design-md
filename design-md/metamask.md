@@ -3,7 +3,7 @@ name: MetaMask
 tagline: Foxy Orange on white — Ethereum wallet design with custom MM Sans, 8-bit fox mascot, friendly-utility voice.
 updated_at: 2026-05-08T00:00:00.000Z
 published_at: 2026-05-07T20:02:42.541Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://metamask.io
 spec: webdesignhot/0.2
 profile: catalog

@@ -3,7 +3,7 @@ name: Supreme
 tagline: Box-logo red, Courier monospace, skate-deadpan minimalism — the most influential streetwear store on the web.
 updated_at: 2026-05-04T19:57:58+12:00
 published_at: 2026-05-04T19:57:58+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://supreme.com
 spec: webdesignhot/0.2
 profile: catalog

@@ -3,7 +3,7 @@ name: "Git"
 tagline: "Distributed version control with warm paper and direct technical routes."
 updated_at: 2026-08-23T11:57:22.636Z
 published_at: 2026-08-23T11:57:22.636Z
-author: webdesignhot
+author: WebDesignHot
 source_url: "https://git-scm.com/"
 spec: webdesignhot/0.2
 profile: catalog

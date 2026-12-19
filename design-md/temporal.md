@@ -3,7 +3,7 @@ name: Temporal
 tagline: Near-black engineering canvas, Aeonik at hairline-light 300, signature indigo CTA — durable-execution gravity for distributed-systems people.
 updated_at: 2026-05-29T21:44:24.257Z
 published_at: 2026-05-29T21:44:24.257Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://temporal.io
 spec: webdesignhot/0.2
 profile: catalog

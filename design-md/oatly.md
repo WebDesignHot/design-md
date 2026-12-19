@@ -3,7 +3,7 @@ name: Oatly
 tagline: "Handwritten food storytelling with black humor and a warm cream ground."
 updated_at: 2026-08-05T01:54:57.232Z
 published_at: 2026-08-05T01:54:57.232Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.oatly.com/en-us
 spec: webdesignhot/0.2
 profile: catalog

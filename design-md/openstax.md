@@ -3,7 +3,7 @@ name: OpenStax
 tagline: 'Accessible education utility with pale blue sections, orange actions, and institutional information density.'
 updated_at: 2026-07-26T12:00:00+12:00
 published_at: 2026-07-26T12:00:00+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://openstax.org
 spec: webdesignhot/0.2
 profile: catalog

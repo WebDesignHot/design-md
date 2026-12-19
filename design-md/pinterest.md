@@ -3,7 +3,7 @@ name: Pinterest
 tagline: Masonry feed as product, restrained chrome around it — white canvas, near-black text, Pinterest red reserved for action.
 updated_at: 2026-05-28T11:00:00+12:00
 published_at: 2026-05-28T11:00:00+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.pinterest.com
 spec: webdesignhot/0.2
 profile: catalog

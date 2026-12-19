@@ -3,7 +3,7 @@ name: ProtoPie
 tagline: High-fidelity prototyping explained through crisp white space, lavender product stages, and decisive purple actions.
 updated_at: 2026-08-03T06:37:00.000Z
 published_at: 2026-08-03T06:37:00.000Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.protopie.io/
 spec: webdesignhot/0.2
 profile: catalog

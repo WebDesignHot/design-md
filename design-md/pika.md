@@ -3,7 +3,7 @@ name: Pika
 tagline: A cream-canvas AI video studio in custom Telka type, with peach and black pill CTAs.
 updated_at: 2026-05-28T23:10:59.523Z
 published_at: 2026-05-28T23:10:59.523Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://pika.art
 spec: webdesignhot/0.2
 profile: catalog

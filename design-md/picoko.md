@@ -3,7 +3,7 @@ name: Picoko
 tagline: Warm-white canvas, weight-900 Outfit, and one blazing pink — product photography reimagined in seconds.
 updated_at: 2026-05-28T23:37:00.340Z
 published_at: 2026-05-28T23:37:00.340Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.picoko.com
 spec: webdesignhot/0.2
 profile: catalog

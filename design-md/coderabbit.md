@@ -3,7 +3,7 @@ name: CodeRabbit
 tagline: Near-black AI-review canvas — warm CodeRabbit orange accent, Plus Jakarta Sans, sharp 4px white CTAs.
 updated_at: 2026-05-28T23:12:25.568Z
 published_at: 2026-05-28T23:12:25.568Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.coderabbit.ai
 spec: webdesignhot/0.2
 profile: catalog

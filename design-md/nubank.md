@@ -3,7 +3,7 @@ name: Nubank
 tagline: 'Roxo #8d0de3 as the whole brand — white nuSansDisplay on dark purple, 999px pill CTAs, anti-bank warmth.'
 updated_at: 2026-05-29T00:00:00.000Z
 published_at: 2026-05-28T22:15:14.013Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://nubank.com.br
 spec: webdesignhot/0.2
 profile: catalog

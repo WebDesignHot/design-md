@@ -3,7 +3,7 @@ name: "npm"
 tagline: "The public JavaScript registry where packages become building blocks."
 updated_at: 2026-08-05T04:56:06.847Z
 published_at: 2026-08-05T04:56:06.847Z
-author: webdesignhot
+author: WebDesignHot
 source_url: "https://www.npmjs.com/"
 spec: webdesignhot/0.2
 profile: catalog

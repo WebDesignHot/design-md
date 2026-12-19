@@ -3,7 +3,7 @@ name: HeroUI
 tagline: 'Neutral component-library canvas with Inter type, blue pills, soft controls, and a live UI sample board.'
 updated_at: 2026-07-09T12:55:00+12:00
 published_at: 2026-07-09T12:55:00+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.heroui.com
 spec: webdesignhot/0.2
 profile: catalog

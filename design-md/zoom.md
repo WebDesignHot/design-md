@@ -3,7 +3,7 @@ name: Zoom
 tagline: 'Zoom Blue `#0B5CFF` on white — geometric sans wordmark, Workplace-era AI Companion friendly-corporate register.'
 updated_at: 2026-05-27T23:16:51.186Z
 published_at: 2026-05-27T23:16:51.186Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://zoom.us
 spec: webdesignhot/0.2
 profile: catalog

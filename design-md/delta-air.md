@@ -3,7 +3,7 @@ name: Delta Air Lines
 tagline: Whitney sans on near-white, Delta navy + signal red — the Hartsfield-Jackson aircraft livery translated to web typography.
 updated_at: 2026-05-08T00:00:00.000Z
 published_at: 2026-05-07T20:02:03.914Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.delta.com
 spec: webdesignhot/0.2
 profile: catalog

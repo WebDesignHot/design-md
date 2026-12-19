@@ -3,7 +3,7 @@ name: ReadMe
 tagline: 'Developer-docs system with Bureau serif display, deep navy demo canvas, blue CTAs, and pill navigation.'
 updated_at: 2026-07-09T12:54:00+12:00
 published_at: 2026-07-09T12:54:00+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://readme.com
 spec: webdesignhot/0.2
 profile: catalog

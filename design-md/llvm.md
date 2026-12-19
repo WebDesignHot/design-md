@@ -3,7 +3,7 @@ name: "LLVM"
 tagline: "Compiler infrastructure presented as a durable technical index."
 updated_at: 2026-08-23T11:57:18.433Z
 published_at: 2026-08-23T11:57:18.433Z
-author: webdesignhot
+author: WebDesignHot
 source_url: "https://llvm.org/"
 spec: webdesignhot/0.2
 profile: catalog

@@ -3,7 +3,7 @@ name: Casper
 tagline: Cozy DTC sleep brand — Casper navy/indigo ink (`#1e306e`) on a pure-white canvas, deep-navy `#012169` pill CTAs at 32px radius, Calibre body under New Kansas friendly-serif display. Premium that tucks you in.
 updated_at: 2026-05-28T23:13:13.385Z
 published_at: 2026-05-28T23:13:13.385Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://casper.com
 spec: webdesignhot/0.2
 profile: catalog

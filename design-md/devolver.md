@@ -3,7 +3,7 @@ name: Devolver Digital
 tagline: "Indie game publishing with a dark, irreverent editorial voice."
 updated_at: 2026-08-05T01:54:31.177Z
 published_at: 2026-08-05T01:54:31.177Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.devolverdigital.com/
 spec: webdesignhot/0.2
 profile: catalog

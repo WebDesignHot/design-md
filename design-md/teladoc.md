@@ -3,7 +3,7 @@ name: Teladoc Health
 tagline: Human virtual care in warm editorial type, calm violet navigation, and reassuring photographic stories.
 updated_at: 2026-08-03T06:32:00.000Z
 published_at: 2026-08-03T06:32:00.000Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.teladochealth.com/
 spec: webdesignhot/0.2
 profile: catalog

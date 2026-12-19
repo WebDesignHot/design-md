@@ -3,7 +3,7 @@ name: Height
 tagline: AI-PM workspace dressed in chalk pastels — Inter at modest weights over a near-paper canvas, with a single confident accent and an AI-purple voltage moment.
 updated_at: 2026-05-05T19:20:38+12:00
 published_at: 2026-05-05T10:17:17+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://height.app
 spec: webdesignhot/0.2
 profile: catalog

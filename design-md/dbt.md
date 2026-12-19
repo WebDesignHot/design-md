@@ -1,9 +1,9 @@
 ---
 name: dbt Labs
-tagline: dbt orange #fe6703 over a white analytics-engineering canvas — the data-transformation brand that codes its CTA in ink, not white.
+tagline: 'dbt orange #fe6703 over a white analytics-engineering canvas — the data-transformation brand that codes its CTA in ink, not white.'
 updated_at: 2026-05-30T00:00:00.000Z
 published_at: 2026-05-29T21:44:29.497Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.getdbt.com
 spec: webdesignhot/0.2
 profile: catalog

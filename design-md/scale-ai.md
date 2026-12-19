@@ -1,9 +1,9 @@
 ---
 name: Scale AI
-tagline: White canvas, Aeonik at a colossal 116px, black 8px CTAs, and a signature deep-to-light purple gradient (#5933b2 → #9068c2).
+tagline: 'White canvas, Aeonik at a colossal 116px, black 8px CTAs, and a signature deep-to-light purple gradient (#5933b2 → #9068c2).'
 updated_at: 2026-05-30T00:00:00.000Z
 published_at: 2026-05-29T21:43:52.422Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://scale.com
 spec: webdesignhot/0.2
 profile: catalog

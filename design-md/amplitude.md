@@ -3,7 +3,7 @@ name: Amplitude
 tagline: 'Light-canvas digital-analytics surface — IBM Plex Sans, grey #565656 body, black full-pill CTAs and a signature #1e61f0 blue.'
 updated_at: 2026-05-29T21:44:39.784Z
 published_at: 2026-05-29T21:44:39.784Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://amplitude.com
 spec: webdesignhot/0.2
 profile: catalog

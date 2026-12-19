@@ -3,7 +3,7 @@ name: Windsurf
 tagline: 'Cream `#f6eede` canvas, dark heroes, Tomato Grotesk at light 300, sharp `#34e8bb` mint DOWNLOAD.'
 updated_at: 2026-05-29T21:43:17.702Z
 published_at: 2026-05-29T21:43:17.702Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://windsurf.com
 spec: webdesignhot/0.2
 profile: catalog

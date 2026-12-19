@@ -3,7 +3,7 @@ name: Warby Parker
 tagline: 'Friendly-premium DTC eyewear — white canvas, bright blue + deep navy, fully pill CTAs.'
 updated_at: 2026-05-28T23:13:03.700Z
 published_at: 2026-05-28T23:13:03.700Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.warbyparker.com
 spec: webdesignhot/0.2
 profile: catalog

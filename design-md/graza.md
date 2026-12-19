@@ -3,7 +3,7 @@ name: Graza
 tagline: Squeeze-bottle olive-oil DTC — quirky GT Alpina Typewriter on peachy-cream, olive type, chartreuse-lime CTAs at 32px.
 updated_at: 2026-05-29T21:45:33.013Z
 published_at: 2026-05-29T21:45:33.013Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.graza.co
 spec: webdesignhot/0.2
 profile: catalog

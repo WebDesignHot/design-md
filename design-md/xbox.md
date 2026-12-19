@@ -3,7 +3,7 @@ name: Xbox
 tagline: Xbox Green on near-black, Microsoft's Segoe UI Display dialed to gamer-coded confidence — bold, energetic, Game Pass-first.
 updated_at: 2026-05-08T00:00:00.000Z
 published_at: 2026-05-07T20:01:41.593Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.xbox.com
 spec: webdesignhot/0.2
 profile: catalog

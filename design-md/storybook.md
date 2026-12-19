@@ -3,7 +3,7 @@ name: Storybook
 tagline: Open-source frontend workshop — white canvas, Nunito Sans, dark hero band, and the signature coral-pink brand mark.
 updated_at: 2026-05-28T23:12:10.229Z
 published_at: 2026-05-28T23:12:10.229Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://storybook.js.org
 spec: webdesignhot/0.2
 profile: catalog

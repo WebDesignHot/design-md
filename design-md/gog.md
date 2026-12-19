@@ -3,7 +3,7 @@ name: GOG
 tagline: DRM-free game discovery in graphite chrome, soft gray shelves, and a focused purple commerce accent.
 updated_at: 2026-08-03T05:54:39.000Z
 published_at: 2026-08-03T05:54:39.000Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.gog.com/en/
 spec: webdesignhot/0.2
 profile: catalog

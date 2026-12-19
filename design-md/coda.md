@@ -3,7 +3,7 @@ name: Coda
 tagline: 'White-canvas productivity surface — Calibre display over Inter body, near-black UI with a single confident #0066ff blue and warm-cream callouts.'
 updated_at: 2026-05-29T21:44:57.076Z
 published_at: 2026-05-29T21:44:57.076Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://coda.io
 spec: webdesignhot/0.2
 profile: catalog

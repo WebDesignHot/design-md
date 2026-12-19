@@ -3,7 +3,7 @@ name: Anytype
 tagline: Pure-black canvas, white ink, and a multi-color 'any' palette — a local-first, encrypted knowledge base that turns privacy into a colorful object.
 updated_at: 2026-05-29T21:45:12.977Z
 published_at: 2026-05-29T21:45:12.977Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://anytype.io
 spec: webdesignhot/0.2
 profile: catalog

@@ -3,7 +3,7 @@ name: Whimsical
 tagline: "A playful visual workspace for diagrams, flows, and shared thinking."
 updated_at: 2026-08-05T01:55:49.220Z
 published_at: 2026-08-05T01:55:49.220Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://whimsical.com/
 spec: webdesignhot/0.2
 profile: catalog

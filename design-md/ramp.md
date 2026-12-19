@@ -3,7 +3,7 @@ name: Ramp
 tagline: 'Off-yellow `#fcfb70` and black-on-white editorial — finance ops dressed as a printed annual report.'
 updated_at: 2026-05-06T08:44:32+12:00
 published_at: 2026-05-03T16:32:19+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://ramp.com
 spec: webdesignhot/0.2
 profile: catalog

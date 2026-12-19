@@ -3,7 +3,7 @@ name: Sierra
 tagline: Calm enterprise-AI — light canvas, deep-green hero, GT America, full-pill CTAs.
 updated_at: 2026-05-29T21:43:27.608Z
 published_at: 2026-05-29T21:43:27.608Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://sierra.ai
 spec: webdesignhot/0.2
 profile: catalog

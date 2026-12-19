@@ -3,7 +3,7 @@ name: SKIMS
 tagline: 'Nude-neutral minimal luxury — cream canvas, dark photographic hero, warm near-black #2d2a26, sharp 0px.'
 updated_at: 2026-05-29T21:45:19.745Z
 published_at: 2026-05-29T21:45:19.745Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://skims.com
 spec: webdesignhot/0.2
 profile: catalog

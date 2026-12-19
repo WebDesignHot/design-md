@@ -3,7 +3,7 @@ name: "Python"
 tagline: "A readable language community with blue trust and yellow energy."
 updated_at: 2026-08-05T04:56:10.738Z
 published_at: 2026-08-05T04:56:10.738Z
-author: webdesignhot
+author: WebDesignHot
 source_url: "https://www.python.org/"
 spec: webdesignhot/0.2
 profile: catalog

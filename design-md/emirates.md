@@ -3,7 +3,7 @@ name: Emirates
 tagline: 'Custom-serif luxury — Emirates red on light grey, gold accents, Fly Better editorial calm.'
 updated_at: 2026-05-28T22:15:51.961Z
 published_at: 2026-05-28T22:15:51.961Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.emirates.com
 spec: webdesignhot/0.2
 profile: catalog

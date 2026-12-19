@@ -3,7 +3,7 @@ name: Supercell
 tagline: "Character-led mobile game worlds with a bright, direct rhythm."
 updated_at: 2026-08-05T01:26:02.912Z
 published_at: 2026-08-05T01:26:02.912Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://supercell.com/en/
 spec: webdesignhot/0.2
 profile: catalog

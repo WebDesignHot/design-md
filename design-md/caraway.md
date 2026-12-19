@@ -3,7 +3,7 @@ name: Caraway
 tagline: 'Wholesome non-toxic-cookware DTC — Suisse Works serif on warm off-white, deep teal-green pill CTAs, pastel colorway palette.'
 updated_at: 2026-05-29T21:45:35.043Z
 published_at: 2026-05-29T21:45:35.043Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.carawayhome.com
 spec: webdesignhot/0.2
 profile: catalog

@@ -3,7 +3,7 @@ name: Spline
 tagline: Pure-black 3D-design canvas with electric-blue CTAs and a playful multi-color accent set — the browser becomes the viewport.
 updated_at: 2026-05-29T21:44:44.452Z
 published_at: 2026-05-29T21:44:44.452Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://spline.design
 spec: webdesignhot/0.2
 profile: catalog

@@ -3,7 +3,7 @@ name: fal
 tagline: 'Pure white canvas, focal display at 120px, and near-black #252527 CTAs — generative-AI inference at editorial scale.'
 updated_at: 2026-05-28T23:11:22.117Z
 published_at: 2026-05-28T23:11:22.117Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://fal.ai
 spec: webdesignhot/0.2
 profile: catalog

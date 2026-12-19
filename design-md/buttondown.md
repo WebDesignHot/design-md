@@ -3,7 +3,7 @@ name: Buttondown
 tagline: 'Indie newsletter software in heavy 900-weight Auto Pro — electric `#0069ff` pill CTAs and soft-yellow highlights on a pure-white canvas.'
 updated_at: 2026-05-28T23:12:41.909Z
 published_at: 2026-05-28T23:12:41.909Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://buttondown.com
 spec: webdesignhot/0.2
 profile: catalog

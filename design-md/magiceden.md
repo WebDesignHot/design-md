@@ -3,7 +3,7 @@ name: Magic Eden
 tagline: Mint-cream canvas, magenta-mint accent duet, and a custom Foundry display — Solana-native marketplace as boutique gallery.
 updated_at: 2026-05-05T10:17:17+12:00
 published_at: 2026-05-05T10:17:17+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://magiceden.io
 spec: webdesignhot/0.2
 profile: catalog

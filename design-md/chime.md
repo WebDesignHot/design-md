@@ -3,7 +3,7 @@ name: Chime
 tagline: 'Dark green consumer banking hero with bright green actions, app-card product proof, and direct email capture.'
 updated_at: 2026-07-09T13:16:00+12:00
 published_at: 2026-07-09T13:16:00+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.chime.com
 spec: webdesignhot/0.2
 profile: catalog

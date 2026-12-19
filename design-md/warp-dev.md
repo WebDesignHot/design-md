@@ -3,7 +3,7 @@ name: Warp
 tagline: Near-black canvas, neon-lime cursor, real terminal screenshots — a marketing site that boots like a shell.
 updated_at: 2026-05-06T01:20:47+12:00
 published_at: 2026-05-03T16:32:19+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.warp.dev
 spec: webdesignhot/0.2
 profile: catalog

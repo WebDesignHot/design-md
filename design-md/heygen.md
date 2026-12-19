@@ -3,7 +3,7 @@ name: HeyGen
 tagline: 'Clean white canvas, ABC Solar Display headlines, and an electric-cyan #00c3ff CTA with black text — consumer-AI video, friendly and bright.'
 updated_at: 2026-05-29T21:43:22.571Z
 published_at: 2026-05-29T21:43:22.571Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.heygen.com
 spec: webdesignhot/0.2
 profile: catalog

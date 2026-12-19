@@ -3,7 +3,7 @@ name: IHG Hotels & Resorts
 tagline: Direct hotel booking in deep blue utility bands, terracotta actions, and image-rich destination stories.
 updated_at: 2026-08-03T06:34:00.000Z
 published_at: 2026-08-03T06:34:00.000Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.ihg.com/hotels/us/en/reservation
 spec: webdesignhot/0.2
 profile: catalog

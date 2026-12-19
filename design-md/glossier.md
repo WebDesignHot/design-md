@@ -3,7 +3,7 @@ name: Glossier
 tagline: Post-pink austerity — white canvas, single-family Apercu, 0px radius rectangles. The brand that invented millennial-pink chrome in 2014 has retired pink to a footer wash and a single badge color.
 updated_at: 2026-05-09T00:00:00.000Z
 published_at: 2026-05-09T00:00:00.000Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.glossier.com
 spec: webdesignhot/0.2
 profile: catalog

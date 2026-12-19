@@ -3,7 +3,7 @@ name: Boston Consulting Group
 tagline: 'Applied-AI consulting editorial with Henderson serif headlines, warm gray bands, and vivid green actions.'
 updated_at: 2026-07-26T12:00:00+12:00
 published_at: 2026-07-26T12:00:00+12:00
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.bcg.com
 spec: webdesignhot/0.2
 profile: catalog

@@ -3,7 +3,7 @@ name: Bandai Namco Entertainment
 tagline: "Franchise worlds, character energy, and a global game catalog."
 updated_at: 2026-08-05T01:54:28.905Z
 published_at: 2026-08-05T01:54:28.905Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.bandainamcoent.co.jp/english
 spec: webdesignhot/0.2
 profile: catalog

@@ -3,7 +3,7 @@ name: Hilton
 tagline: Hilton Blue on white — confident-contemporary hospitality with Söhne-adjacent sans, blue-on-white photography-led layouts.
 updated_at: 2026-05-08T00:00:00.000Z
 published_at: 2026-05-07T20:02:01.510Z
-author: webdesignhot
+author: WebDesignHot
 source_url: https://www.hilton.com
 spec: webdesignhot/0.2
 profile: catalog
